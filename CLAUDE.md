@@ -236,25 +236,36 @@ Step 6: 自动执行
 
 ---
 
-## 当前进度 (截至2026-05-22)
+## 当前进度 (截至2026-05-22 最终)
 
-### 已完成
-- ✅ 4-Agent管线 (Understander/Planner/Executor/Adjuster)，~2-3s完成完整流程
-- ✅ SSE实时广播 + 前端planning进度可视化
+### 已完成 (18/18 全链路测试通过)
+- ✅ 4-Agent管线 (Understander/Planner/Executor/Adjuster)
+- ✅ SSE实时广播 + 前端规划进度可视化
 - ✅ 7个Tool + 1个Meta Tool (纯Mock实现)
-- ✅ 101个POI Mock数据 (北京朝阳区，餐厅44/娱乐24/公园10/购物8/运动8/咖啡3/甜品2/酒吧2)
+- ✅ 101个POI Mock数据 (餐厅44/娱乐24/公园10/购物8/运动8/咖啡3/甜品2/酒吧2)
 - ✅ Demo双场景 (家庭出游含满座替换, 朋友聚会含天气应急)
 - ✅ 前端7页面全链路 (Input→Confirm→Planning→Result→Execute→Share→SharePreview)
 - ✅ 方案微调 (Adjuster Agent, 局部替换不动全局)
 - ✅ 同伴确认 (分享链接 + 只读预览)
-- ✅ 三级降级执行引擎
-- ✅ Canvas海报生成 (750×1000, 3:4比例, 离线下载)
-- ✅ 草稿手动保存 (localStorage "先保存稍后执行")
+- ✅ 三级降级执行引擎 (自动替换→备选→电话兜底)
+- ✅ Canvas海报生成 (750×1000, 3:4比例)
+- ✅ 草稿手动保存 (localStorage)
+- ✅ **RAG混合检索** (TF-IDF 2795维 + LanceDB + MMR去重, MRR=0.900, Recall@3=50%)
+- ✅ **101 POI文本丰富** (rich_description/review_summary/menu_highlights/travel_note, 30KB→184KB)
+- ✅ **BGE 512d模型就绪** (24MB本地, 数据量扩大后一键切换)
+- ✅ **GitHub开源** (https://github.com/QIU0826/planpal)
 
 ### 待完成
-- ⬜ Demo流程联调测试（启动前后端走通两条完整路径）
 - ⬜ 草稿自动保存（定时localStorage写入）
-- ⬜ 比赛文档（产品文档、PRD、用户旅程）
+- ⬜ 真实天气API接入（和风天气）
 - ⬜ 录制Demo视频
-- ⬜ 真实天气API接入（和风天气，预留接口已完成）
-- ⬜ RAG优化方案落地（POI向量检索 → 替换纯tag过滤）
+- ⬜ 比赛产品文档 + PPT
+
+### RAG 检索指标 (10 query评估集)
+| 指标 | TF-IDF原始 | TF-IDF优化后 | 
+|------|-----------|-------------|
+| Recall@5 | 32.0% | 38.0% |
+| Recall@3 | 40.0% | 50.0% |
+| MRR | 0.600 | **0.900** |
+| NDCG@5 | 0.399 | 0.593 |
+| CatDiversity | 2.3 | 2.8 |

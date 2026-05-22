@@ -675,6 +675,12 @@ weekend-planner/
 │       │       ├── planner.txt
 │       │       ├── executor.txt
 │       │       └── adjuster.txt
+│       ├── rag/
+│       │   ├── index.ts              # RAG入口 (hybridSearch + MMR去重)
+│       │   ├── embedder.ts           # TF-IDF 2795维 + BGE 512d本地模型
+│       │   └── vectorStore.ts        # LanceDB向量库封装
+│       ├── models/
+│       │   └── bge-small-zh-v1.5/    # BGE中文嵌入模型 (24MB ONNX + tokenizer)
 │       └── tools/
 │           ├── registry.ts        # Tool注册/查找 (7 tools + 1 meta)
 │           ├── search_pois.ts     # 关键字+评分+距离排序 (101 POI, 67行)
