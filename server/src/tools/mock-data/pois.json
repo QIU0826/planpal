@@ -1,0 +1,4777 @@
+[
+  {
+    "id": "park-001",
+    "name": "朝阳公园",
+    "category": "park",
+    "subcategory": "城市公园",
+    "address": "北京市朝阳区朝阳公园南路1号",
+    "location": {
+      "lat": 39.9336,
+      "lng": 116.4756
+    },
+    "rating": 4.5,
+    "review_count": 12830,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "户外",
+      "亲子",
+      "免费",
+      "有停车场",
+      "跑步",
+      "划船",
+      "宠物友好"
+    ],
+    "highlights": [
+      "免费入园",
+      "有儿童游乐区",
+      "湖边可划船",
+      "大草坪适合野餐"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/chaoyang-park/400/300",
+    "meituan_url": "https://meituan.com/poi/park-001",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "06:00-21:00",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "朝阳公园位于朝阳公园南路1号，是一个温馨的公园。免费入园，有儿童游乐区，湖边可划船。无需门票。适合全家出动。 非常适合亲子家庭。可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间06:00-21:00。",
+    "review_summary": [
+      "离家近，经常来，湖边的景色很美。免费的，良心公园。",
+      "带娃来的，孩子玩得不想走，有儿童游乐区。停车场很大，免费的。",
+      "春天来最美，免费入园。拍照效果绝了，发朋友圈被问爆。",
+      "环境维护得不错，大草坪适合野餐。不过周末停车要排队。"
+    ],
+    "travel_note": "周末下午来的，建议避开周末上午，人比较多。整体体验超出预期，值得专门来一趟。"
+  },
+  {
+    "id": "park-002",
+    "name": "奥林匹克森林公园",
+    "category": "park",
+    "subcategory": "森林公园",
+    "address": "北京市朝阳区北辰东路15号",
+    "location": {
+      "lat": 40.0177,
+      "lng": 116.3904
+    },
+    "rating": 4.7,
+    "review_count": 25600,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "户外",
+      "跑步",
+      "骑行",
+      "免费",
+      "自然",
+      "大片花海"
+    ],
+    "highlights": [
+      "南园湿地观鸟",
+      "5公里塑胶跑道",
+      "秋季银杏林绝美",
+      "可租双人自行车"
+    ],
+    "avg_duration_minutes": 150,
+    "thumbnail_url": "https://picsum.photos/seed/olympic-park/400/300",
+    "meituan_url": "https://meituan.com/poi/park-002",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "06:00-20:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个精致的的公园？奥林匹克森林公园是很多人的首选。南园湿地观鸟，5公里塑胶跑道，秋季银杏林绝美。免费开放，年轻人跑步打卡地，整体评分4.7。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间06:00-20:00。",
+    "review_summary": [
+      "带娃来的，孩子玩得不想走，环境特别好。停车场很大，免费的。",
+      "春天来最美，南园湿地观鸟。拍照效果绝了，发朋友圈被问爆。",
+      "环境维护得不错，可租双人自行车。不过周末停车要排队。",
+      "周末来的，人不少但不算挤，秋季银杏林绝美。跑步的人很多，氛围特别好。"
+    ],
+    "travel_note": "第一次来是朋友带的，带个野餐垫，大草坪上躺着特别舒服。后来自己也来了好几次，不会让你失望。"
+  },
+  {
+    "id": "park-003",
+    "name": "蓝色港湾儿童乐园",
+    "category": "park",
+    "subcategory": "主题乐园",
+    "address": "北京市朝阳区朝阳公园路6号",
+    "location": {
+      "lat": 39.9428,
+      "lng": 116.4758
+    },
+    "rating": 4.4,
+    "review_count": 8920,
+    "price_level": 2,
+    "price_per_person": 128,
+    "tags": [
+      "亲子",
+      "户外",
+      "游乐设施",
+      "出片"
+    ],
+    "highlights": [
+      "超大滑梯组合",
+      "蹦床区",
+      "沙坑区",
+      "家长休息区有咖啡"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/solana-kids/400/300",
+    "meituan_url": "https://meituan.com/poi/park-003",
+    "phone": "010-59056688",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:30-19:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "蓝色港湾儿童乐园是北京朝阳区一家大气的公园，超大滑梯组合，蹦床区，沙坑区。人均¥128左右，中等价位，周末遛娃圣地。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间09:30-19:00。",
+    "review_summary": [
+      "离家近，经常来，湖边的景色很美。人均¥128，良心公园。",
+      "带娃来的，孩子玩得不想走，家长休息区有咖啡。停车场很大，人均¥128。",
+      "春天来最美，沙坑区。拍照效果绝了，发朋友圈被问爆。",
+      "环境维护得不错，蹦床区。不过周末停车要排队。"
+    ],
+    "travel_note": "在小红书看到推荐后特意来的，推荐下午三四点来，光线最好。可以放心冲，拍照发朋友圈超多人问地址。"
+  },
+  {
+    "id": "park-004",
+    "name": "将府公园",
+    "category": "park",
+    "subcategory": "社区公园",
+    "address": "北京市朝阳区将台东路甲1号",
+    "location": {
+      "lat": 39.9682,
+      "lng": 116.4981
+    },
+    "rating": 4.3,
+    "review_count": 4500,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "户外",
+      "安静",
+      "免费",
+      "野餐",
+      "跑步",
+      "宠物友好"
+    ],
+    "highlights": [
+      "人少清静",
+      "二月兰花海(春季)",
+      "废弃铁路拍照",
+      "适合遛娃"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/jiangfu-park/400/300",
+    "meituan_url": "https://meituan.com/poi/park-004",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "06:00-20:00",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "人少清静，二月兰花海(春季)，废弃铁路拍照——这就是将府公园的魅力所在。作为朝阳区雅致的公园，这里无需门票。附近居民常去，评分4.3分。 非常适合亲子家庭。可以带着宠物一起来。拍照超出片，适合发朋友圈。 营业时间06:00-20:00。",
+    "review_summary": [
+      "带娃来的，孩子玩得不想走，环境特别好。停车场很大，免费的。",
+      "春天来最美，人少清静。拍照效果绝了，发朋友圈被问爆。",
+      "环境维护得不错，适合遛娃。不过周末停车要排队。",
+      "周末来的，人不少但不算挤，废弃铁路拍照。跑步的人很多，氛围特别好。"
+    ]
+  },
+  {
+    "id": "park-005",
+    "name": "798艺术区",
+    "category": "museum",
+    "subcategory": "艺术园区",
+    "address": "北京市朝阳区酒仙桥路4号",
+    "location": {
+      "lat": 39.9827,
+      "lng": 116.4956
+    },
+    "rating": 4.6,
+    "review_count": 35800,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "艺术",
+      "出片",
+      "免费",
+      "文艺",
+      "展览",
+      "咖啡",
+      "宠物友好"
+    ],
+    "highlights": [
+      "免费开放园区",
+      "画廊和艺术展览",
+      "工业风建筑拍照",
+      "独立咖啡馆密集"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/798-art/400/300",
+    "meituan_url": "https://meituan.com/poi/park-005",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-18:00(园区全天开放)",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "798艺术区位于酒仙桥路4号，是一个充满活力的博物馆。免费开放园区，画廊和艺术展览，工业风建筑拍照。免费开放。文艺青年必去。 可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-18:00(园区全天开放)。",
+    "review_summary": [
+      "布展很用心。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。画廊和艺术展览。周中人少体验更好。",
+      "免费开放园区。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。独立咖啡馆密集。周中人少体验更好。"
+    ]
+  },
+  {
+    "id": "rest-001",
+    "name": "西贝莜面村",
+    "category": "restaurant",
+    "subcategory": "西北菜",
+    "address": "北京市朝阳区朝阳大悦城6层",
+    "location": {
+      "lat": 39.9248,
+      "lng": 116.5142
+    },
+    "rating": 4.5,
+    "review_count": 18200,
+    "price_level": 2,
+    "price_per_person": 85,
+    "tags": [
+      "亲子",
+      "家庭聚餐",
+      "西北菜",
+      "儿童套餐",
+      "环境好"
+    ],
+    "highlights": [
+      "儿童套餐有玩具",
+      "开放式厨房看师傅做面",
+      "服务好",
+      "靠窗位可预订"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/xibei/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-001",
+    "phone": "010-85726688",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-14:30, 17:00-21:30",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "西贝莜面村是北京朝阳区一家人气超高的餐厅，儿童套餐有玩具，开放式厨房看师傅做面，服务好。人均¥85左右，中等价位，工作日中午也要排队。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间11:00-14:30, 17:00-21:30。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。靠窗位可预订。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。服务好。人均¥85，性价比不错。",
+      "开放式厨房看师傅做面确实不错，值得专门来一趟。人均¥85，菜量也还可以。"
+    ],
+    "menu_highlights": "老客推荐：莜面鱼鱼、烤羊排、牛大骨、黄米凉糕、自制酸奶（人均约¥85)。儿童套餐有玩具。",
+    "travel_note": "在小红书看到推荐后特意来的，建议提前一天订位。可以放心冲，拍照发朋友圈超多人问地址。"
+  },
+  {
+    "id": "rest-002",
+    "name": "云海肴",
+    "category": "restaurant",
+    "subcategory": "云南菜",
+    "address": "北京市朝阳区朝阳公园路6号蓝色港湾1层",
+    "location": {
+      "lat": 39.9432,
+      "lng": 116.4761
+    },
+    "rating": 4.4,
+    "review_count": 9800,
+    "price_level": 2,
+    "price_per_person": 90,
+    "tags": [
+      "云南菜",
+      "景观位",
+      "约会",
+      "出片",
+      "菌菇"
+    ],
+    "highlights": [
+      "窗边景观位看湖",
+      "菌菇火锅招牌",
+      "云南特色汽锅鸡",
+      "下午茶套餐"
+    ],
+    "avg_duration_minutes": 70,
+    "thumbnail_url": "https://picsum.photos/seed/yunhaiyao/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-002",
+    "phone": "010-59051234",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个格调满满的的餐厅？云海肴是很多人的首选。窗边景观位看湖，菌菇火锅招牌，云南特色汽锅鸡。人均¥90左右，中等价位，朋友聚会常来，整体评分4.4。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:00-22:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。窗边景观位看湖。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。下午茶套餐。人均¥90，性价比不错。",
+      "云南特色汽锅鸡确实不错，值得专门来一趟。人均¥90，菜量也还可以。"
+    ],
+    "menu_highlights": "人气菜品：汽锅鸡、香茅草烤鱼、黑松露牛肝菌焖饭、玫瑰鲜花饼（人均约¥90)。窗边景观位看湖。",
+    "travel_note": "第一次来是朋友带的，推荐点套餐比单点划算。后来自己也来了好几次，不会让你失望。"
+  },
+  {
+    "id": "rest-003",
+    "name": "铃木食堂",
+    "category": "restaurant",
+    "subcategory": "日料",
+    "address": "北京市朝阳区将台路甲2号",
+    "location": {
+      "lat": 39.969,
+      "lng": 116.4975
+    },
+    "rating": 4.3,
+    "review_count": 5600,
+    "price_level": 2,
+    "price_per_person": 65,
+    "tags": [
+      "日料",
+      "安静",
+      "一人食",
+      "定食",
+      "小店"
+    ],
+    "highlights": [
+      "牛肉寿喜锅定食",
+      "安静庭院环境",
+      "手写菜单",
+      "每日限量"
+    ],
+    "avg_duration_minutes": 50,
+    "thumbnail_url": "https://picsum.photos/seed/suzuki/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-003",
+    "phone": "010-84367890",
+    "booking_supported": false,
+    "booking_method": "phone",
+    "opening_hours": "11:30-14:00, 17:30-21:00(周一休)",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "铃木食堂位于将台路甲2号，是一个充满活力的餐厅。牛肉寿喜锅定食，安静庭院环境，手写菜单。人均¥65左右，中等价位。家庭聚餐首选。 拍照超出片，适合发朋友圈。 营业时间11:30-14:00, 17:30-21:00(周一休)。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。安静庭院环境。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。牛肉寿喜锅定食。人均¥65，性价比不错。",
+      "每日限量确实不错，值得专门来一趟。人均¥65，菜量也还可以。"
+    ],
+    "menu_highlights": "必试：三文鱼刺身、鳗鱼饭、天妇罗（人均约¥65)。牛肉寿喜锅定食。"
+  },
+  {
+    "id": "rest-004",
+    "name": "大董烤鸭店",
+    "category": "restaurant",
+    "subcategory": "烤鸭",
+    "address": "北京市朝阳区工体东门北侧",
+    "location": {
+      "lat": 39.9325,
+      "lng": 116.4519
+    },
+    "rating": 4.6,
+    "review_count": 22000,
+    "price_level": 3,
+    "price_per_person": 280,
+    "tags": [
+      "烤鸭",
+      "商务宴请",
+      "环境好",
+      "仪式感",
+      "创意菜"
+    ],
+    "highlights": [
+      "酥不腻烤鸭招牌",
+      "环境雅致",
+      "意境菜摆盘精美",
+      "需提前1天订位"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/dadong/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-004",
+    "phone": "010-65511888",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-14:00, 17:00-21:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "酥不腻烤鸭招牌，环境雅致，意境菜摆盘精美——这就是大董烤鸭店的魅力所在。作为朝阳区雅致的餐厅，这里人均¥280左右，高端消费。回头客特别多，评分4.6分。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:00-14:00, 17:00-21:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。意境菜摆盘精美。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。环境雅致。人均¥280，性价比不错。",
+      "酥不腻烤鸭招牌确实不错，值得专门来一趟。人均¥280，菜量也还可以。"
+    ],
+    "menu_highlights": "推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥280)。酥不腻烤鸭招牌。"
+  },
+  {
+    "id": "rest-005",
+    "name": "大跃啤酒",
+    "category": "restaurant",
+    "subcategory": "精酿酒吧",
+    "address": "北京市朝阳区新中街乙12号",
+    "location": {
+      "lat": 39.9371,
+      "lng": 116.4438
+    },
+    "rating": 4.5,
+    "review_count": 7600,
+    "price_level": 2,
+    "price_per_person": 60,
+    "tags": [
+      "精酿",
+      "烧烤",
+      "聚会",
+      "热闹",
+      "户外座",
+      "宠物友好"
+    ],
+    "highlights": [
+      "自酿精酿啤酒12款",
+      "户外庭院座",
+      "美式烧烤",
+      "不接受预订先到先得"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/secret/great-leap/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-005",
+    "phone": "010-64168887",
+    "booking_supported": false,
+    "booking_method": "phone",
+    "opening_hours": "16:00-01:00",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "大跃啤酒是北京朝阳区一家大气的餐厅，自酿精酿啤酒12款，户外庭院座，美式烧烤。人均¥60左右，中等价位，工作日中午也要排队。 可以带着宠物一起来。 营业时间16:00-01:00。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。不接受预订先到先得。人均¥60，性价比不错。",
+      "美式烧烤确实不错，值得专门来一趟。人均¥60，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。户外庭院座。服务也挺好的。"
+    ],
+    "menu_highlights": "招牌必点：精酿六连杯、美式烧烤拼盘、芝士汉堡、炸鸡翅（人均约¥60)。自酿精酿啤酒12款。",
+    "travel_note": "作为餐厅爱好者，这家确实很惊喜。推荐点套餐比单点划算。会再来的。"
+  },
+  {
+    "id": "rest-006",
+    "name": "Seesaw Coffee",
+    "category": "restaurant",
+    "subcategory": "咖啡",
+    "address": "北京市朝阳区朝阳大悦城1层",
+    "location": {
+      "lat": 39.9245,
+      "lng": 116.514
+    },
+    "rating": 4.3,
+    "review_count": 4200,
+    "price_level": 2,
+    "price_per_person": 40,
+    "tags": [
+      "咖啡",
+      "轻食",
+      "出片",
+      "适合办公",
+      "甜品"
+    ],
+    "highlights": [
+      "手冲咖啡",
+      "澳白招牌",
+      "落地窗采光好",
+      "有插座适合办公"
+    ],
+    "avg_duration_minutes": 40,
+    "thumbnail_url": "https://picsum.photos/seed/seesaw/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-006",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "08:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个精致的的餐厅？Seesaw Coffee是很多人的首选。手冲咖啡，澳白招牌，落地窗采光好。人均¥40左右，中等价位，朋友聚会常来，整体评分4.3。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间08:00-22:00。",
+    "review_summary": [
+      "排队排了20分钟，但吃到嘴里就觉得值了。每次来都满意。服务也挺好的。",
+      "落地窗采光好。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。澳白招牌。环境还可以，适合约会。",
+      "来过好几次了，出品稳定。手冲咖啡。人均¥40，性价比不错。"
+    ],
+    "menu_highlights": "回头客最爱：手冲单品、冰滴咖啡、澳白（人均约¥40)。手冲咖啡。"
+  },
+  {
+    "id": "rest-007",
+    "name": "轻食主义",
+    "category": "restaurant",
+    "subcategory": "轻食沙拉",
+    "address": "北京市朝阳区三里屯太古里南区B1",
+    "location": {
+      "lat": 39.9347,
+      "lng": 116.4555
+    },
+    "rating": 4.2,
+    "review_count": 3200,
+    "price_level": 2,
+    "price_per_person": 55,
+    "tags": [
+      "轻食",
+      "沙拉",
+      "健康",
+      "减肥",
+      "出片"
+    ],
+    "highlights": [
+      "自选沙拉碗",
+      "冷压果汁",
+      "低卡甜品",
+      "适合健身人群"
+    ],
+    "avg_duration_minutes": 40,
+    "thumbnail_url": "https://picsum.photos/seed/greens/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-007",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-21:30",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "轻食主义位于三里屯太古里南，是一个温馨的餐厅。自选沙拉碗，冷压果汁，低卡甜品。人均¥55左右，中等价位。家庭聚餐首选。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-21:30。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。冷压果汁。人均¥55，性价比不错。",
+      "自选沙拉碗确实不错，值得专门来一趟。人均¥55，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。适合健身人群。服务也挺好的。"
+    ],
+    "menu_highlights": "老客推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥55)。自选沙拉碗。"
+  },
+  {
+    "id": "rest-008",
+    "name": "海底捞火锅",
+    "category": "restaurant",
+    "subcategory": "火锅",
+    "address": "北京市朝阳区望京华彩商业中心4层",
+    "location": {
+      "lat": 39.9972,
+      "lng": 116.4847
+    },
+    "rating": 4.6,
+    "review_count": 45000,
+    "price_level": 2,
+    "price_per_person": 120,
+    "tags": [
+      "火锅",
+      "服务好",
+      "聚会",
+      "排队",
+      "夜宵"
+    ],
+    "highlights": [
+      "等位免费美甲/擦鞋",
+      "儿童乐园托管",
+      "生日有惊喜表演",
+      "24小时营业"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/haidilao/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-008",
+    "phone": "010-84728888",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "24小时",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "等位免费美甲/擦鞋，儿童乐园托管，生日有惊喜表演——这就是海底捞火锅的魅力所在。作为朝阳区惬意的餐厅，这里人均¥120左右，中等价位。回头客特别多，评分4.6分。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间24小时。",
+    "review_summary": [
+      "排队排了20分钟，但吃到嘴里就觉得值了。每次来都满意。服务也挺好的。",
+      "等位免费美甲/擦鞋。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。24小时营业。环境还可以，适合约会。",
+      "来过好几次了，出品稳定。生日有惊喜表演。人均¥120，性价比不错。"
+    ],
+    "menu_highlights": "人气菜品：番茄牛腩锅、虾滑、秘制牛肉、捞派毛肚（人均约¥120)。等位免费美甲/擦鞋。"
+  },
+  {
+    "id": "rest-009",
+    "name": "花厨",
+    "category": "restaurant",
+    "subcategory": "创意菜",
+    "address": "北京市朝阳区三里屯太古里北区N8楼",
+    "location": {
+      "lat": 39.935,
+      "lng": 116.4562
+    },
+    "rating": 4.5,
+    "review_count": 8900,
+    "price_level": 2,
+    "price_per_person": 150,
+    "tags": [
+      "约会",
+      "鲜花",
+      "出片",
+      "仪式感",
+      "纪念日",
+      "甜品"
+    ],
+    "highlights": [
+      "全鲜花装饰环境",
+      "每道菜都有鲜花入菜",
+      "适合纪念日和求婚",
+      "需提前预订"
+    ],
+    "avg_duration_minutes": 80,
+    "thumbnail_url": "https://picsum.photos/seed/tomato/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-009",
+    "phone": "010-64178886",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "花厨是北京朝阳区一家舒适的餐厅，全鲜花装饰环境，每道菜都有鲜花入菜，适合纪念日和求婚。人均¥150左右，中等价位，工作日中午也要排队。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:00-22:00。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。需提前预订。人均¥150，性价比不错。",
+      "适合纪念日和求婚确实不错，值得专门来一趟。人均¥150，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。每道菜都有鲜花入菜。服务也挺好的。"
+    ],
+    "menu_highlights": "必试：提拉米苏、抹茶千层、杨枝甘露（人均约¥150)。全鲜花装饰环境。"
+  },
+  {
+    "id": "rest-010",
+    "name": "聚宝源",
+    "category": "restaurant",
+    "subcategory": "涮羊肉",
+    "address": "北京市朝阳区牛街输入胡同5号",
+    "location": {
+      "lat": 39.9235,
+      "lng": 116.422
+    },
+    "rating": 4.7,
+    "review_count": 31000,
+    "price_level": 2,
+    "price_per_person": 100,
+    "tags": [
+      "涮羊肉",
+      "老北京",
+      "排队",
+      "地道",
+      "聚会"
+    ],
+    "highlights": [
+      "手切鲜羊肉必点",
+      "烧饼一绝",
+      "老北京铜锅",
+      "常年排队建议错峰"
+    ],
+    "avg_duration_minutes": 70,
+    "thumbnail_url": "https://picsum.photos/seed/jubaoyuan/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-010",
+    "phone": "010-63526688",
+    "booking_supported": false,
+    "booking_method": "phone",
+    "opening_hours": "10:30-14:00, 16:30-21:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "聚宝源位于牛街输入胡同5号，是一个温馨的餐厅。手切鲜羊肉必点，烧饼一绝，老北京铜锅。人均¥100左右，中等价位。家庭聚餐首选。 非常适合亲子家庭。 营业时间10:30-14:00, 16:30-21:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。烧饼一绝。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。手切鲜羊肉必点。人均¥100，性价比不错。",
+      "常年排队建议错峰确实不错，值得专门来一趟。人均¥100，菜量也还可以。"
+    ],
+    "menu_highlights": "老客推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥100)。手切鲜羊肉必点。"
+  },
+  {
+    "id": "ent-001",
+    "name": "密室逃脱·X先生",
+    "category": "entertainment",
+    "subcategory": "密室逃脱",
+    "address": "北京市朝阳区望京SOHO塔1-B座3层",
+    "location": {
+      "lat": 40.0012,
+      "lng": 116.4815
+    },
+    "rating": 4.5,
+    "review_count": 7200,
+    "price_level": 2,
+    "price_per_person": 168,
+    "tags": [
+      "密室",
+      "聚会",
+      "沉浸式",
+      "悬疑",
+      "团队"
+    ],
+    "highlights": [
+      "4人起订完美人数",
+      "沉浸式剧情",
+      "60分钟一个主题",
+      "有恐怖和非恐可选"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/escape/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-001",
+    "phone": "010-84729990",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-23:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "4人起订完美人数，沉浸式剧情，60分钟一个主题——这就是密室逃脱·X先生的魅力所在。作为朝阳区宝藏级别的休闲娱乐，这里人均¥168左右，中等价位。周末场场爆满，评分4.5分。 有停车场，开车来很方便。 营业时间10:00-23:00。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "4人起订完美人数。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。有恐怖和非恐可选。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。60分钟一个主题。人均¥168。"
+    ],
+    "travel_note": "带对象来的，对象特别开心。第一次玩建议选新手模式。强烈推荐，已经列入常去清单。"
+  },
+  {
+    "id": "ent-002",
+    "name": "陶然手工坊",
+    "category": "entertainment",
+    "subcategory": "手工体验",
+    "address": "北京市朝阳区朝阳大悦城5层",
+    "location": {
+      "lat": 39.925,
+      "lng": 116.5145
+    },
+    "rating": 4.4,
+    "review_count": 3800,
+    "price_level": 2,
+    "price_per_person": 128,
+    "tags": [
+      "手工",
+      "亲子",
+      "约会",
+      "陶艺",
+      "DIY"
+    ],
+    "highlights": [
+      "陶艺拉坯体验",
+      "彩绘课程",
+      "老师手把手教",
+      "成品可带走"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/pottery/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-002",
+    "phone": "010-85723345",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-21:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "陶然手工坊是北京朝阳区一家人气超高的休闲娱乐，陶艺拉坯体验，彩绘课程，老师手把手教。人均¥128左右，中等价位，年轻人聚集地。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-21:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！成品可带走。工作人员很专业，下次还来。",
+      "老师手把手教。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。彩绘课程。拍照好看，女朋友很满意。"
+    ],
+    "travel_note": "作为休闲娱乐爱好者，这家确实很惊喜。4-6个人体验最佳。会再来的。"
+  },
+  {
+    "id": "ent-003",
+    "name": "油画体验馆·ArtJam",
+    "category": "entertainment",
+    "subcategory": "绘画体验",
+    "address": "北京市朝阳区798艺术区D区",
+    "location": {
+      "lat": 39.983,
+      "lng": 116.496
+    },
+    "rating": 4.3,
+    "review_count": 2100,
+    "price_level": 2,
+    "price_per_person": 158,
+    "tags": [
+      "画画",
+      "约会",
+      "出片",
+      "文艺",
+      "下午茶"
+    ],
+    "highlights": [
+      "零基础可画",
+      "提供所有画材",
+      "老师指导",
+      "附赠一杯饮品"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/artjam/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-003",
+    "phone": "010-57621234",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-20:00(周二休)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个格调满满的的休闲娱乐？油画体验馆·ArtJam是很多人的首选。零基础可画，提供所有画材，老师指导。人均¥158左右，中等价位，情侣约会好去处，整体评分4.3。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-20:00(周二休)。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "老师指导。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。提供所有画材。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。零基础可画。人均¥158。"
+    ]
+  },
+  {
+    "id": "ent-004",
+    "name": "射箭馆·弓夫",
+    "category": "entertainment",
+    "subcategory": "射箭",
+    "address": "北京市朝阳区工体北路甲2号",
+    "location": {
+      "lat": 39.934,
+      "lng": 116.4505
+    },
+    "rating": 4.5,
+    "review_count": 4500,
+    "price_level": 2,
+    "price_per_person": 120,
+    "tags": [
+      "射箭",
+      "聚会",
+      "运动",
+      "室内",
+      "竞技"
+    ],
+    "highlights": [
+      "专业教练指导",
+      "多种弓可选",
+      "计分系统有比赛感",
+      "新手友好"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/archery/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-004",
+    "phone": "010-64165556",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "射箭馆·弓夫位于工体北路甲2号，是一个充满活力的休闲娱乐。专业教练指导，多种弓可选，计分系统有比赛感。人均¥120左右，中等价位。团建热门选择。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！多种弓可选。工作人员很专业，下次还来。",
+      "专业教练指导。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。新手友好。拍照好看，女朋友很满意。"
+    ],
+    "travel_note": "第一次来是朋友带的，周末场次紧张，最好提前两天订。后来自己也来了好几次，不会让你失望。"
+  },
+  {
+    "id": "ent-005",
+    "name": "VR沉浸式体验馆",
+    "category": "entertainment",
+    "subcategory": "VR体验",
+    "address": "北京市朝阳区合生汇B2层",
+    "location": {
+      "lat": 39.9208,
+      "lng": 116.5012
+    },
+    "rating": 4.2,
+    "review_count": 2800,
+    "price_level": 2,
+    "price_per_person": 98,
+    "tags": [
+      "VR",
+      "科技",
+      "聚会",
+      "室内",
+      "新奇"
+    ],
+    "highlights": [
+      "多人联机对战",
+      "全景沉浸",
+      "30+游戏可选",
+      "适合团建"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/vr-play/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-005",
+    "phone": "010-87326789",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "多人联机对战，全景沉浸，30+游戏可选——这就是VR沉浸式体验馆的魅力所在。作为朝阳区雅致的休闲娱乐，这里人均¥98左右，中等价位。周末场场爆满，评分4.2分。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间10:00-22:00。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "30+游戏可选。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。全景沉浸。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。多人联机对战。人均¥98。"
+    ],
+    "travel_note": "周末下午来的，第一次玩建议选新手模式。整体体验非常满意，值得专门来一趟。"
+  },
+  {
+    "id": "ent-006",
+    "name": "乐高探索中心",
+    "category": "entertainment",
+    "subcategory": "亲子乐园",
+    "address": "北京市朝阳区常营龙湖天街3层",
+    "location": {
+      "lat": 39.928,
+      "lng": 116.6012
+    },
+    "rating": 4.6,
+    "review_count": 6700,
+    "price_level": 2,
+    "price_per_person": 160,
+    "tags": [
+      "亲子",
+      "乐高",
+      "室内",
+      "拼搭",
+      "创意"
+    ],
+    "highlights": [
+      "超大乐高池",
+      "4D影院",
+      "乐高赛车轨道",
+      "乐高城市微缩景观"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/lego/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-006",
+    "phone": "010-65789901",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-19:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "乐高探索中心是北京朝阳区一家大气的休闲娱乐，超大乐高池，4D影院，乐高赛车轨道。人均¥160左右，中等价位，年轻人聚集地。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-19:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！乐高城市微缩景观。工作人员很专业，下次还来。",
+      "乐高赛车轨道。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。4D影院。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "ent-007",
+    "name": "唱吧麦颂KTV",
+    "category": "entertainment",
+    "subcategory": "KTV",
+    "address": "北京市朝阳区三里屯SOHO B座B1",
+    "location": {
+      "lat": 39.9328,
+      "lng": 116.457
+    },
+    "rating": 4,
+    "review_count": 5200,
+    "price_level": 2,
+    "price_per_person": 80,
+    "tags": [
+      "KTV",
+      "聚会",
+      "唱歌",
+      "室内",
+      "夜生活"
+    ],
+    "highlights": [
+      "曲库全",
+      "音响效果好",
+      "小包适合4-6人",
+      "可提前在线选歌"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/ktv/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-007",
+    "phone": "010-57893456",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "12:00-02:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "想找一个精致的的休闲娱乐？唱吧麦颂KTV是很多人的首选。曲库全，音响效果好，小包适合4-6人。人均¥80左右，中等价位，情侣约会好去处，整体评分4。 有停车场，开车来很方便。 营业时间12:00-02:00。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "曲库全。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。可提前在线选歌。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。小包适合4-6人。人均¥80。"
+    ]
+  },
+  {
+    "id": "ent-008",
+    "name": "桌游吧·不鸽",
+    "category": "entertainment",
+    "subcategory": "桌游",
+    "address": "北京市朝阳区望京凯德MALL 4层",
+    "location": {
+      "lat": 39.9958,
+      "lng": 116.4825
+    },
+    "rating": 4.4,
+    "review_count": 3500,
+    "price_level": 1,
+    "price_per_person": 45,
+    "tags": [
+      "桌游",
+      "聚会",
+      "室内",
+      "休闲",
+      "便宜"
+    ],
+    "highlights": [
+      "200+桌游可选",
+      "店员教玩",
+      "饮料畅饮",
+      "可坐一下午"
+    ],
+    "avg_duration_minutes": 180,
+    "thumbnail_url": "https://picsum.photos/seed/boardgame/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-008",
+    "phone": "010-84726678",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "12:00-23:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "桌游吧·不鸽位于望京凯德MALL 4层，是一个温馨的休闲娱乐。200+桌游可选，店员教玩，饮料畅饮。人均¥45左右，平价亲民。团建热门选择。 有停车场，开车来很方便。 营业时间12:00-23:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！店员教玩。工作人员很专业，下次还来。",
+      "200+桌游可选。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。可坐一下午。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "ent-009",
+    "name": "室内攀岩馆·ClimbOn",
+    "category": "sports",
+    "subcategory": "攀岩",
+    "address": "北京市朝阳区酒仙桥东路9号",
+    "location": {
+      "lat": 39.975,
+      "lng": 116.4988
+    },
+    "rating": 4.5,
+    "review_count": 3100,
+    "price_level": 2,
+    "price_per_person": 138,
+    "tags": [
+      "攀岩",
+      "运动",
+      "室内",
+      "挑战",
+      "聚会"
+    ],
+    "highlights": [
+      "10米高岩壁",
+      "新手抱石区",
+      "教练指导",
+      "不限时"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/climb/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-009",
+    "phone": "010-64321111",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "10米高岩壁，新手抱石区，教练指导——这就是室内攀岩馆·ClimbOn的魅力所在。作为朝阳区惬意的运动场馆，这里人均¥138左右，中等价位。需要提前预约，评分4.5分。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00。",
+    "review_summary": [
+      "教练很耐心。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。教练指导。建议提前预约。",
+      "新手抱石区。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "10米高岩壁。教练很专业，新手也不用担心。"
+    ]
+  },
+  {
+    "id": "ent-010",
+    "name": "开心麻花·磁剧场",
+    "category": "entertainment",
+    "subcategory": "话剧",
+    "address": "北京市朝阳区望京文化中心",
+    "location": {
+      "lat": 40.003,
+      "lng": 116.4875
+    },
+    "rating": 4.6,
+    "review_count": 5800,
+    "price_level": 2,
+    "price_per_person": 180,
+    "tags": [
+      "话剧",
+      "约会",
+      "喜剧",
+      "室内",
+      "文化"
+    ],
+    "highlights": [
+      "开心麻花经典剧目",
+      "沉浸式小剧场",
+      "笑点密集",
+      "提前选座"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/theater/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-010",
+    "phone": "010-51236688",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "场次: 14:30 / 19:30",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "想找一个精致的的休闲娱乐？开心麻花·磁剧场是很多人的首选。开心麻花经典剧目，沉浸式小剧场，笑点密集。人均¥180左右，中等价位，情侣约会好去处，整体评分4.6。 有停车场，开车来很方便。 营业时间场次: 14:30 / 19:30。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！开心麻花经典剧目。工作人员很专业，下次还来。",
+      "提前选座。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。笑点密集。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "shop-001",
+    "name": "朝阳大悦城",
+    "category": "shopping",
+    "subcategory": "购物中心",
+    "address": "北京市朝阳区朝阳北路101号",
+    "location": {
+      "lat": 39.9245,
+      "lng": 116.514
+    },
+    "rating": 4.5,
+    "review_count": 45000,
+    "price_level": 2,
+    "price_per_person": null,
+    "tags": [
+      "购物",
+      "餐饮",
+      "电影院",
+      "亲子",
+      "室内"
+    ],
+    "highlights": [
+      "10层超大综合体",
+      "品牌齐全",
+      "顶楼有花园",
+      "儿童层设施丰富"
+    ],
+    "avg_duration_minutes": 180,
+    "thumbnail_url": "https://picsum.photos/seed/joycity/400/300",
+    "meituan_url": "https://meituan.com/poi/shop-001",
+    "phone": "010-85726688",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "朝阳大悦城位于朝阳北路101号，是一个氛围感十足的购物。10层超大综合体，品牌齐全，顶楼有花园。可免费进入。文艺青年聚集地。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间10:00-22:00。",
+    "review_summary": [
+      "陈列很有品味。停车方便，逛完还可以在附近吃饭。",
+      "逛了一下午，品牌齐全。店面设计感很强，拍照好看。",
+      "周末人还挺多的，10层超大综合体。价格免费的，可以接受。",
+      "儿童层设施丰富。停车方便，逛完还可以在附近吃饭。"
+    ]
+  },
+  {
+    "id": "shop-002",
+    "name": "三里屯太古里",
+    "category": "shopping",
+    "subcategory": "开放式街区",
+    "address": "北京市朝阳区三里屯路19号",
+    "location": {
+      "lat": 39.9345,
+      "lng": 116.456
+    },
+    "rating": 4.6,
+    "review_count": 52000,
+    "price_level": 3,
+    "price_per_person": null,
+    "tags": [
+      "购物",
+      "潮流",
+      "出片",
+      "网红",
+      "咖啡",
+      "酒吧",
+      "宠物友好"
+    ],
+    "highlights": [
+      "开放式街区",
+      "潮牌旗舰店",
+      "网红餐厅聚集",
+      "适合街拍"
+    ],
+    "avg_duration_minutes": 150,
+    "thumbnail_url": "https://picsum.photos/seed/taikooli/400/300",
+    "meituan_url": "https://meituan.com/poi/shop-002",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "开放式街区，潮牌旗舰店，网红餐厅聚集——这就是三里屯太古里的魅力所在。作为朝阳区宝藏级别的购物，这里免费开放。周末逛街必去，评分4.6分。 可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00。",
+    "review_summary": [
+      "周末人还挺多的，淘到了好东西。价格免费的，可以接受。",
+      "开放式街区。停车方便，逛完还可以在附近吃饭。",
+      "逛了一下午，适合街拍。店面设计感很强，拍照好看。",
+      "周末人还挺多的，网红餐厅聚集。价格免费的，可以接受。"
+    ]
+  },
+  {
+    "id": "shop-003",
+    "name": "花市·鲜花工坊",
+    "category": "shopping",
+    "subcategory": "花店",
+    "address": "北京市朝阳区亮马桥路48号",
+    "location": {
+      "lat": 39.9525,
+      "lng": 116.471
+    },
+    "rating": 4.7,
+    "review_count": 2800,
+    "price_level": 2,
+    "price_per_person": null,
+    "tags": [
+      "鲜花",
+      "纪念日",
+      "礼物",
+      "配送",
+      "出片"
+    ],
+    "highlights": [
+      "进口花材",
+      "花艺师定制花束",
+      "支持同城配送",
+      "可预订惊喜送达"
+    ],
+    "avg_duration_minutes": 20,
+    "thumbnail_url": "https://picsum.photos/seed/flower/400/300",
+    "meituan_url": "https://meituan.com/poi/shop-003",
+    "phone": "010-64628899",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "08:00-20:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "花市·鲜花工坊是北京朝阳区一家人气超高的购物，进口花材，花艺师定制花束，支持同城配送。无需门票，淘货好地方。 拍照超出片，适合发朋友圈。 营业时间08:00-20:00。",
+    "review_summary": [
+      "周末人还挺多的，逛起来很舒服。价格免费的，可以接受。",
+      "可预订惊喜送达。停车方便，逛完还可以在附近吃饭。",
+      "逛了一下午，支持同城配送。店面设计感很强，拍照好看。",
+      "周末人还挺多的，花艺师定制花束。价格免费的，可以接受。"
+    ],
+    "travel_note": "第一次来是朋友带的，负一层的美食广场很好吃。后来自己也来了好几次，不会让你失望。"
+  },
+  {
+    "id": "shop-004",
+    "name": "蛋糕叔叔",
+    "category": "shopping",
+    "subcategory": "蛋糕店",
+    "address": "北京市朝阳区望京阜通西大街12号",
+    "location": {
+      "lat": 39.999,
+      "lng": 116.48
+    },
+    "rating": 4.4,
+    "review_count": 5200,
+    "price_level": 2,
+    "price_per_person": null,
+    "tags": [
+      "蛋糕",
+      "生日",
+      "纪念日",
+      "配送",
+      "定制"
+    ],
+    "highlights": [
+      "动物奶油",
+      "可定制图案文字",
+      "2小时急送",
+      "网红款 ins风蛋糕"
+    ],
+    "avg_duration_minutes": 15,
+    "thumbnail_url": "https://picsum.photos/seed/cake/400/300",
+    "meituan_url": "https://meituan.com/poi/shop-004",
+    "phone": "010-64725566",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "09:00-21:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "想找一个格调满满的的购物？蛋糕叔叔是很多人的首选。动物奶油，可定制图案文字，2小时急送。可免费进入，文艺青年聚集地，整体评分4.4。 非常适合亲子家庭。拍照超出片，适合发朋友圈。 营业时间09:00-21:00。",
+    "review_summary": [
+      "逛了一下午，淘到了好东西。店面设计感很强，拍照好看。",
+      "周末人还挺多的，动物奶油。价格免费的，可以接受。",
+      "网红款 ins风蛋糕。停车方便，逛完还可以在附近吃饭。",
+      "逛了一下午，2小时急送。店面设计感很强，拍照好看。"
+    ]
+  },
+  {
+    "id": "res-001",
+    "name": "昆虫博物馆",
+    "category": "museum",
+    "subcategory": "自然博物馆",
+    "address": "北京市朝阳区科学院南路2号",
+    "location": {
+      "lat": 39.9795,
+      "lng": 116.4215
+    },
+    "rating": 4.3,
+    "review_count": 1800,
+    "price_level": 1,
+    "price_per_person": 30,
+    "tags": [
+      "博物馆",
+      "亲子",
+      "自然",
+      "室内",
+      "教育"
+    ],
+    "highlights": [
+      "活体昆虫展示",
+      "蝴蝶馆",
+      "互动触摸区",
+      "新开不久人少"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/insect/400/300",
+    "meituan_url": "https://meituan.com/poi/res-001",
+    "phone": "010-82612345",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-17:00(周一闭馆)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "昆虫博物馆是北京朝阳区一家大气的博物馆，活体昆虫展示，蝴蝶馆，互动触摸区。人均¥30左右，平价亲民，周末人不多。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间09:00-17:00(周一闭馆)。",
+    "review_summary": [
+      "展览品质高。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。新开不久人少。周中人少体验更好。",
+      "互动触摸区。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。蝴蝶馆。周中人少体验更好。"
+    ],
+    "travel_note": "周末下午来的，逛完可以去楼下的咖啡厅。整体体验非常满意，值得专门来一趟。"
+  },
+  {
+    "id": "res-002",
+    "name": "中国电影博物馆",
+    "category": "museum",
+    "subcategory": "电影博物馆",
+    "address": "北京市朝阳区南影路9号",
+    "location": {
+      "lat": 39.956,
+      "lng": 116.523
+    },
+    "rating": 4.4,
+    "review_count": 6500,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "博物馆",
+      "电影",
+      "免费",
+      "室内",
+      "约会",
+      "亲子"
+    ],
+    "highlights": [
+      "IMAX巨幕厅",
+      "电影历史展",
+      "互动拍摄体验",
+      "免费需预约"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/film-museum/400/300",
+    "meituan_url": "https://meituan.com/poi/res-002",
+    "phone": "010-84352666",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-16:30(周一闭馆)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "IMAX巨幕厅，电影历史展，互动拍摄体验——这就是中国电影博物馆的魅力所在。作为朝阳区雅致的博物馆，这里无需门票。适合安静逛，评分4.4分。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间09:00-16:30(周一闭馆)。",
+    "review_summary": [
+      "很安静，适合慢慢逛。展品很丰富。周中人少体验更好。",
+      "IMAX巨幕厅。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。免费需预约。周中人少体验更好。",
+      "互动拍摄体验。展览质量很高，逛了2个小时还意犹未尽。"
+    ]
+  },
+  {
+    "id": "res-003",
+    "name": "今日美术馆",
+    "category": "museum",
+    "subcategory": "当代美术馆",
+    "address": "北京市朝阳区百子湾路32号",
+    "location": {
+      "lat": 39.9112,
+      "lng": 116.485
+    },
+    "rating": 4.3,
+    "review_count": 4200,
+    "price_level": 2,
+    "price_per_person": 80,
+    "tags": [
+      "美术馆",
+      "当代艺术",
+      "出片",
+      "约会",
+      "文艺"
+    ],
+    "highlights": [
+      "当代艺术展览",
+      "建筑本身很美",
+      "咖啡厅观展套餐",
+      "展览更新快"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/today-art/400/300",
+    "meituan_url": "https://meituan.com/poi/res-003",
+    "phone": "010-58760600",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-18:00(周一闭馆)",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "今日美术馆位于百子湾路32号，是一个充满活力的博物馆。当代艺术展览，建筑本身很美，咖啡厅观展套餐。人均¥80左右，中等价位。文艺青年必去。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-18:00(周一闭馆)。",
+    "review_summary": [
+      "布展很用心。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。建筑本身很美。周中人少体验更好。",
+      "当代艺术展览。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。展览更新快。周中人少体验更好。"
+    ]
+  },
+  {
+    "id": "res-004",
+    "name": "红砖美术馆",
+    "category": "museum",
+    "subcategory": "美术馆",
+    "address": "北京市朝阳区崔各庄乡何各庄村",
+    "location": {
+      "lat": 40.031,
+      "lng": 116.497
+    },
+    "rating": 4.6,
+    "review_count": 9800,
+    "price_level": 2,
+    "price_per_person": 120,
+    "tags": [
+      "美术馆",
+      "建筑",
+      "出片",
+      "约会",
+      "文艺",
+      "园林"
+    ],
+    "highlights": [
+      "红砖建筑绝美出片",
+      "园林与艺术融合",
+      "周末有导览",
+      "咖啡厅环境好"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/redbrick/400/300",
+    "meituan_url": "https://meituan.com/poi/res-004",
+    "phone": "010-84576669",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-17:30(周一闭馆)",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个格调满满的的博物馆？红砖美术馆是很多人的首选。红砖建筑绝美出片，园林与艺术融合，周末有导览。人均¥120左右，中等价位，周末人不多，整体评分4.6。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-17:30(周一闭馆)。",
+    "review_summary": [
+      "很安静，适合慢慢逛。文化氛围浓厚。周中人少体验更好。",
+      "周末有导览。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。园林与艺术融合。周中人少体验更好。",
+      "红砖建筑绝美出片。展览质量很高，逛了2个小时还意犹未尽。"
+    ]
+  },
+  {
+    "id": "sport-001",
+    "name": "冰立方冰上运动中心",
+    "category": "sports",
+    "subcategory": "滑冰",
+    "address": "北京市朝阳区天辰东路11号",
+    "location": {
+      "lat": 39.991,
+      "lng": 116.389
+    },
+    "rating": 4.5,
+    "review_count": 5500,
+    "price_level": 2,
+    "price_per_person": 80,
+    "tags": [
+      "滑冰",
+      "运动",
+      "亲子",
+      "室内",
+      "奥运场馆"
+    ],
+    "highlights": [
+      "冬奥场馆",
+      "真冰体验",
+      "有儿童辅助器材",
+      "教练可约"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/icecube/400/300",
+    "meituan_url": "https://meituan.com/poi/sport-001",
+    "phone": "010-84378888",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "冰立方冰上运动中心是北京朝阳区一家人气超高的运动场馆，冬奥场馆，真冰体验，有儿童辅助器材。人均¥80左右，中等价位，装备党天堂。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00。",
+    "review_summary": [
+      "运动体验很棒。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "教练可约。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。有儿童辅助器材。建议提前预约。",
+      "真冰体验。运动完浑身舒畅，推荐给喜欢运动的朋友。"
+    ],
+    "travel_note": "第一次来是朋友带的，工作日白天人少体验更好。后来自己也来了好几次，不会让你失望。"
+  },
+  {
+    "id": "sport-002",
+    "name": "高尔夫练习场·都市果岭",
+    "category": "sports",
+    "subcategory": "高尔夫",
+    "address": "北京市朝阳区东风南路8号",
+    "location": {
+      "lat": 39.947,
+      "lng": 116.518
+    },
+    "rating": 4.2,
+    "review_count": 1800,
+    "price_level": 2,
+    "price_per_person": 150,
+    "tags": [
+      "高尔夫",
+      "户外",
+      "约会",
+      "运动",
+      "轻奢"
+    ],
+    "highlights": [
+      "教练指导",
+      "球具可租",
+      "练习场景观好",
+      "有茶歇区"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/golf/400/300",
+    "meituan_url": "https://meituan.com/poi/sport-002",
+    "phone": "010-84345555",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "08:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个格调满满的的运动场馆？高尔夫练习场·都市果岭是很多人的首选。教练指导，球具可租，练习场景观好。人均¥150左右，中等价位，需要提前预约，整体评分4.2。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间08:00-22:00。",
+    "review_summary": [
+      "场地条件很好。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "教练指导。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。有茶歇区。建议提前预约。",
+      "练习场景观好。运动完浑身舒畅，推荐给喜欢运动的朋友。"
+    ],
+    "travel_note": "周末下午来的，建议提前预约场地。整体体验非常满意，值得专门来一趟。"
+  },
+  {
+    "id": "rest-011",
+    "name": "四季民福烤鸭店",
+    "category": "restaurant",
+    "subcategory": "烤鸭",
+    "address": "北京市朝阳区望京街9号",
+    "location": {
+      "lat": 39.998,
+      "lng": 116.483
+    },
+    "rating": 4.5,
+    "review_count": 15500,
+    "price_level": 2,
+    "price_per_person": 120,
+    "tags": [
+      "烤鸭",
+      "北京菜",
+      "家庭聚餐",
+      "景观位",
+      "排队"
+    ],
+    "highlights": [
+      "故宫观景位(另一家店)",
+      "烤鸭性价比高",
+      "炸酱面地道",
+      "可在线取号"
+    ],
+    "avg_duration_minutes": 70,
+    "thumbnail_url": "https://picsum.photos/seed/sijiminfo/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-011",
+    "phone": "010-84728866",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:30-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "故宫观景位(另一家店)，烤鸭性价比高，炸酱面地道——这就是四季民福烤鸭店的魅力所在。作为朝阳区惬意的餐厅，这里人均¥120左右，中等价位。回头客特别多，评分4.5分。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间10:30-22:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。故宫观景位(另一家店)。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。可在线取号。人均¥120，性价比不错。",
+      "炸酱面地道确实不错，值得专门来一趟。人均¥120，菜量也还可以。"
+    ],
+    "menu_highlights": "人气菜品：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉（人均约¥120)。故宫观景位(另一家店)。"
+  },
+  {
+    "id": "rest-012",
+    "name": "京A精酿啤酒",
+    "category": "restaurant",
+    "subcategory": "精酿酒吧",
+    "address": "北京市朝阳区幸福村中路57号",
+    "location": {
+      "lat": 39.938,
+      "lng": 116.4475
+    },
+    "rating": 4.4,
+    "review_count": 6200,
+    "price_level": 2,
+    "price_per_person": 90,
+    "tags": [
+      "精酿",
+      "聚会",
+      "汉堡",
+      "户外座",
+      "热闹",
+      "宠物友好"
+    ],
+    "highlights": [
+      "自酿获奖精酿",
+      "芝士汉堡招牌",
+      "户外大院子",
+      "周末有DJ"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/jinga/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-012",
+    "phone": "010-64165557",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "16:00-01:00",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "京A精酿啤酒是北京朝阳区一家舒适的餐厅，自酿获奖精酿，芝士汉堡招牌，户外大院子。人均¥90左右，中等价位，工作日中午也要排队。 可以带着宠物一起来。 营业时间16:00-01:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。周末有DJ。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。户外大院子。人均¥90，性价比不错。",
+      "芝士汉堡招牌确实不错，值得专门来一趟。人均¥90，菜量也还可以。"
+    ],
+    "menu_highlights": "必试：IPA品鉴套装、世涛、酸啤（人均约¥90)。自酿获奖精酿。",
+    "travel_note": "周末下午来的，靠窗的位置最好。整体体验非常满意，值得专门来一趟。"
+  },
+  {
+    "id": "ent-011",
+    "name": "萌宠乐园·柯基咖啡",
+    "category": "entertainment",
+    "subcategory": "宠物咖啡",
+    "address": "北京市朝阳区青年路华纺新天地1层",
+    "location": {
+      "lat": 39.926,
+      "lng": 116.522
+    },
+    "rating": 4.6,
+    "review_count": 4800,
+    "price_level": 2,
+    "price_per_person": 68,
+    "tags": [
+      "宠物",
+      "咖啡",
+      "约会",
+      "出片",
+      "治愈",
+      "亲子",
+      "宠物友好"
+    ],
+    "highlights": [
+      "10只柯基随便撸",
+      "附赠饮品",
+      "拍照道具多",
+      "需预约限流"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/corgi/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-011",
+    "phone": "010-85721112",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-20:00",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "萌宠乐园·柯基咖啡位于青年路华纺新天地1层，是一个温馨的休闲娱乐。10只柯基随便撸，附赠饮品，拍照道具多。人均¥68左右，中等价位。团建热门选择。 非常适合亲子家庭。可以带着宠物一起来。拍照超出片，适合发朋友圈。 营业时间11:00-20:00。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "附赠饮品。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。10只柯基随便撸。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。需预约限流。人均¥68。"
+    ]
+  },
+  {
+    "id": "park-006",
+    "name": "望京SOHO中心绿地",
+    "category": "park",
+    "subcategory": "城市绿地",
+    "address": "北京市朝阳区望京街10号",
+    "location": {
+      "lat": 39.9998,
+      "lng": 116.481
+    },
+    "rating": 4.1,
+    "review_count": 2100,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "户外",
+      "免费",
+      "喷泉",
+      "夜景",
+      "跑步",
+      "宠物友好"
+    ],
+    "highlights": [
+      "音乐喷泉整点表演",
+      "夜景灯光美",
+      "周边餐饮多",
+      "适合饭后散步"
+    ],
+    "avg_duration_minutes": 40,
+    "thumbnail_url": "https://picsum.photos/seed/soho-green/400/300",
+    "meituan_url": "https://meituan.com/poi/park-006",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "全天开放",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个格调满满的的公园？望京SOHO中心绿地是很多人的首选。音乐喷泉整点表演，夜景灯光美，周边餐饮多。可免费进入，年轻人跑步打卡地，整体评分4.1。 非常适合亲子家庭。可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间全天开放。",
+    "review_summary": [
+      "带娃来的，孩子玩得不想走，环境特别好。停车场很大，免费的。",
+      "春天来最美，周边餐饮多。拍照效果绝了，发朋友圈被问爆。",
+      "环境维护得不错，夜景灯光美。不过周末停车要排队。",
+      "周末来的，人不少但不算挤，音乐喷泉整点表演。跑步的人很多，氛围特别好。"
+    ]
+  },
+  {
+    "id": "shop-005",
+    "name": "泡泡玛特旗舰店",
+    "category": "shopping",
+    "subcategory": "潮玩",
+    "address": "北京市朝阳区三里屯太古里南区1层",
+    "location": {
+      "lat": 39.9343,
+      "lng": 116.4558
+    },
+    "rating": 4.3,
+    "review_count": 8900,
+    "price_level": 2,
+    "price_per_person": null,
+    "tags": [
+      "潮玩",
+      "盲盒",
+      "亲子",
+      "礼物",
+      "打卡"
+    ],
+    "highlights": [
+      "超大Molly装置可合影",
+      "限定款盲盒",
+      "盲盒墙打卡",
+      "送小朋友礼物首选"
+    ],
+    "avg_duration_minutes": 30,
+    "thumbnail_url": "https://picsum.photos/seed/popmart/400/300",
+    "meituan_url": "https://meituan.com/poi/shop-005",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "泡泡玛特旗舰店位于三里屯太古里南，是一个充满活力的购物。超大Molly装置可合影，限定款盲盒，盲盒墙打卡。免费开放。周末逛街必去。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00。",
+    "review_summary": [
+      "逛了一下午，陈列很有品味。店面设计感很强，拍照好看。",
+      "周末人还挺多的，限定款盲盒。价格免费的，可以接受。",
+      "超大Molly装置可合影。停车方便，逛完还可以在附近吃饭。",
+      "逛了一下午，送小朋友礼物首选。店面设计感很强，拍照好看。"
+    ]
+  },
+  {
+    "id": "rest-013",
+    "name": "川味观·江湖菜",
+    "category": "restaurant",
+    "subcategory": "川菜",
+    "address": "北京市朝阳区望京街9号商业楼2层",
+    "location": {
+      "lat": 39.9965,
+      "lng": 116.4835
+    },
+    "rating": 4.3,
+    "review_count": 7200,
+    "price_level": 2,
+    "price_per_person": 75,
+    "tags": [
+      "川菜",
+      "辣",
+      "聚会",
+      "下饭",
+      "性价比"
+    ],
+    "highlights": [
+      "水煮鱼招牌",
+      "麻婆豆腐地道",
+      "分量大适合分享",
+      "工作日午市套餐划算"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/chuanwei/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-013",
+    "phone": "010-84726699",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "想找一个设计感很强的的餐厅？川味观·江湖菜是很多人的首选。水煮鱼招牌，麻婆豆腐地道，分量大适合分享。人均¥75左右，中等价位，朋友聚会常来，整体评分4.3。 有停车场，开车来很方便。 营业时间11:00-22:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。分量大适合分享。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。麻婆豆腐地道。人均¥75，性价比不错。",
+      "水煮鱼招牌确实不错，值得专门来一趟。人均¥75，菜量也还可以。"
+    ],
+    "menu_highlights": "推荐：水煮鱼、麻婆豆腐、辣子鸡、蒜泥白肉、夫妻肺片（人均约¥75)。水煮鱼招牌。"
+  },
+  {
+    "id": "rest-014",
+    "name": "粤食堂·点心专门店",
+    "category": "restaurant",
+    "subcategory": "粤菜",
+    "address": "北京市朝阳区三里屯太古里南区3层",
+    "location": {
+      "lat": 39.9345,
+      "lng": 116.4562
+    },
+    "rating": 4.5,
+    "review_count": 8900,
+    "price_level": 2,
+    "price_per_person": 110,
+    "tags": [
+      "粤菜",
+      "点心",
+      "家庭聚餐",
+      "早茶",
+      "清淡"
+    ],
+    "highlights": [
+      "虾饺皇现点现蒸",
+      "烧鹅每日限量",
+      "周末早茶排队",
+      "有圆桌包间"
+    ],
+    "avg_duration_minutes": 75,
+    "thumbnail_url": "https://picsum.photos/seed/yueshitang/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-014",
+    "phone": "010-64168899",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-14:30, 17:00-21:30",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "粤食堂·点心专门店位于三里屯太古里南，是一个氛围感十足的餐厅。虾饺皇现点现蒸，烧鹅每日限量，周末早茶排队。人均¥110左右，中等价位。家庭聚餐首选。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间09:00-14:30, 17:00-21:30。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。烧鹅每日限量。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。虾饺皇现点现蒸。人均¥110，性价比不错。",
+      "有圆桌包间确实不错，值得专门来一趟。人均¥110，菜量也还可以。"
+    ],
+    "menu_highlights": "招牌必点：白切鸡、蜜汁叉烧、虾饺、干炒牛河（人均约¥110)。虾饺皇现点现蒸。"
+  },
+  {
+    "id": "rest-015",
+    "name": "明洞韩式烤肉",
+    "category": "restaurant",
+    "subcategory": "韩料",
+    "address": "北京市朝阳区望京阜通西大街18号",
+    "location": {
+      "lat": 39.998,
+      "lng": 116.479
+    },
+    "rating": 4.4,
+    "review_count": 10500,
+    "price_level": 2,
+    "price_per_person": 100,
+    "tags": [
+      "韩料",
+      "烤肉",
+      "聚会",
+      "热闹",
+      "夜宵"
+    ],
+    "highlights": [
+      "五花肉厚切",
+      "免费小菜无限续",
+      "西瓜烧酒招牌",
+      "服务员帮烤"
+    ],
+    "avg_duration_minutes": 80,
+    "thumbnail_url": "https://picsum.photos/seed/mingdong/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-015",
+    "phone": "010-64723344",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:30-23:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "五花肉厚切，免费小菜无限续，西瓜烧酒招牌——这就是明洞韩式烤肉的魅力所在。作为朝阳区宝藏级别的餐厅，这里人均¥100左右，中等价位。回头客特别多，评分4.4分。 有停车场，开车来很方便。 营业时间11:30-23:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。五花肉厚切。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。服务员帮烤。人均¥100，性价比不错。",
+      "西瓜烧酒招牌确实不错，值得专门来一趟。人均¥100，菜量也还可以。"
+    ],
+    "menu_highlights": "回头客最爱：宫保鸡丁、鱼香肉丝、糖醋里脊（人均约¥100)。五花肉厚切。"
+  },
+  {
+    "id": "rest-016",
+    "name": "素食星球",
+    "category": "restaurant",
+    "subcategory": "素食",
+    "address": "北京市朝阳区酒仙桥路10号",
+    "location": {
+      "lat": 39.978,
+      "lng": 116.498
+    },
+    "rating": 4.3,
+    "review_count": 3200,
+    "price_level": 2,
+    "price_per_person": 80,
+    "tags": [
+      "素食",
+      "健康",
+      "轻食",
+      "出片",
+      "安静"
+    ],
+    "highlights": [
+      "植物肉创意料理",
+      "有机食材",
+      "环境禅意",
+      "适合素食主义者和尝鲜"
+    ],
+    "avg_duration_minutes": 55,
+    "thumbnail_url": "https://picsum.photos/seed/vegplanet/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-016",
+    "phone": "010-64320011",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "11:00-21:00(周二休)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "素食星球是北京朝阳区一家人气超高的餐厅，植物肉创意料理，有机食材，环境禅意。人均¥80左右，中等价位，工作日中午也要排队。 非常适合亲子家庭。拍照超出片，适合发朋友圈。 营业时间11:00-21:00(周二休)。",
+    "review_summary": [
+      "排队排了20分钟，但吃到嘴里就觉得值了。每次来都满意。服务也挺好的。",
+      "适合素食主义者和尝鲜。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。环境禅意。环境还可以，适合约会。",
+      "来过好几次了，出品稳定。有机食材。人均¥80，性价比不错。"
+    ],
+    "menu_highlights": "老客推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥80)。植物肉创意料理。"
+  },
+  {
+    "id": "rest-017",
+    "name": "很久以前羊肉串",
+    "category": "restaurant",
+    "subcategory": "烧烤",
+    "address": "北京市朝阳区青年路华纺新天地B1",
+    "location": {
+      "lat": 39.9255,
+      "lng": 116.5225
+    },
+    "rating": 4.4,
+    "review_count": 14200,
+    "price_level": 2,
+    "price_per_person": 70,
+    "tags": [
+      "烧烤",
+      "聚会",
+      "夜宵",
+      "热闹",
+      "排队"
+    ],
+    "highlights": [
+      "自烤羊肉串",
+      "自动旋转烤架",
+      "呼伦贝尔草原羊",
+      "深夜排队王"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/skewer/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-017",
+    "phone": "010-85724455",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "17:00-02:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "想找一个格调满满的的餐厅？很久以前羊肉串是很多人的首选。自烤羊肉串，自动旋转烤架，呼伦贝尔草原羊。人均¥70左右，中等价位，朋友聚会常来，整体评分4.4。 营业时间17:00-02:00。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。自烤羊肉串。人均¥70，性价比不错。",
+      "深夜排队王确实不错，值得专门来一趟。人均¥70，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。呼伦贝尔草原羊。服务也挺好的。"
+    ],
+    "menu_highlights": "人气菜品：烤羊排、秘制鸡翅、烤茄子、蒜蓉生蚝（人均约¥70)。自烤羊肉串。"
+  },
+  {
+    "id": "rest-018",
+    "name": "马记兰州牛肉面",
+    "category": "restaurant",
+    "subcategory": "面馆",
+    "address": "北京市朝阳区酒仙桥中路6号",
+    "location": {
+      "lat": 39.9775,
+      "lng": 116.4955
+    },
+    "rating": 4.1,
+    "review_count": 3800,
+    "price_level": 1,
+    "price_per_person": 25,
+    "tags": [
+      "面食",
+      "便宜",
+      "一人食",
+      "快餐",
+      "清真"
+    ],
+    "highlights": [
+      "手工拉面",
+      "牛肉汤头鲜",
+      "辣椒油一绝",
+      "10分钟出餐"
+    ],
+    "avg_duration_minutes": 25,
+    "thumbnail_url": "https://picsum.photos/seed/noodle/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-018",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "07:00-21:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "马记兰州牛肉面位于酒仙桥中路6号，是一个充满活力的餐厅。手工拉面，牛肉汤头鲜，辣椒油一绝。人均¥25左右，平价亲民。家庭聚餐首选。 非常适合亲子家庭。 营业时间07:00-21:00。",
+    "review_summary": [
+      "排队排了20分钟，但吃到嘴里就觉得值了。每次来都满意。服务也挺好的。",
+      "牛肉汤头鲜。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。手工拉面。环境还可以，适合约会。",
+      "来过好几次了，出品稳定。10分钟出餐。人均¥25，性价比不错。"
+    ],
+    "menu_highlights": "必试：宫保鸡丁、鱼香肉丝、糖醋里脊（人均约¥25)。手工拉面。"
+  },
+  {
+    "id": "rest-019",
+    "name": "小吊梨汤",
+    "category": "restaurant",
+    "subcategory": "北京菜",
+    "address": "北京市朝阳区工体北路甲1号",
+    "location": {
+      "lat": 39.9335,
+      "lng": 116.451
+    },
+    "rating": 4.5,
+    "review_count": 16800,
+    "price_level": 2,
+    "price_per_person": 85,
+    "tags": [
+      "北京菜",
+      "家庭聚餐",
+      "老字号",
+      "环境好",
+      "烤鸭"
+    ],
+    "highlights": [
+      "小吊梨汤必点",
+      "宫廷奶酪",
+      "四合院环境",
+      "乾隆白菜招牌凉菜"
+    ],
+    "avg_duration_minutes": 70,
+    "thumbnail_url": "https://picsum.photos/seed/litang/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-019",
+    "phone": "010-65512233",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-14:00, 17:00-21:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "小吊梨汤必点，宫廷奶酪，四合院环境——这就是小吊梨汤的魅力所在。作为朝阳区雅致的餐厅，这里人均¥85左右，中等价位。回头客特别多，评分4.5分。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:00-14:00, 17:00-21:00。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。四合院环境。人均¥85，性价比不错。",
+      "宫廷奶酪确实不错，值得专门来一趟。人均¥85，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。小吊梨汤必点。服务也挺好的。"
+    ],
+    "menu_highlights": "推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥85)。小吊梨汤必点。"
+  },
+  {
+    "id": "rest-020",
+    "name": "鼎泰丰",
+    "category": "restaurant",
+    "subcategory": "台湾菜",
+    "address": "北京市朝阳区建国路87号SKP 6层",
+    "location": {
+      "lat": 39.9105,
+      "lng": 116.4775
+    },
+    "rating": 4.5,
+    "review_count": 11200,
+    "price_level": 3,
+    "price_per_person": 160,
+    "tags": [
+      "台湾菜",
+      "小笼包",
+      "约会",
+      "商务",
+      "精致"
+    ],
+    "highlights": [
+      "蟹粉小笼包招牌",
+      "蛋炒饭意外好吃",
+      "服务专业",
+      "开放式厨房"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/dingtaifeng/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-020",
+    "phone": "010-65308888",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-21:30",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个格调满满的的餐厅？鼎泰丰是很多人的首选。蟹粉小笼包招牌，蛋炒饭意外好吃，服务专业。人均¥160左右，高端消费，朋友聚会常来，整体评分4.5。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:00-21:30。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。蟹粉小笼包招牌。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。开放式厨房。人均¥160，性价比不错。",
+      "服务专业确实不错，值得专门来一趟。人均¥160，菜量也还可以。"
+    ],
+    "menu_highlights": "人气菜品：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉（人均约¥160)。蟹粉小笼包招牌。",
+    "travel_note": "带朋友来的，朋友特别开心。靠窗的位置最好。强烈推荐，已经列入常去清单。"
+  },
+  {
+    "id": "rest-021",
+    "name": "泰辣椒",
+    "category": "restaurant",
+    "subcategory": "泰国菜",
+    "address": "北京市朝阳区三里屯太古里北区NLG-12",
+    "location": {
+      "lat": 39.9352,
+      "lng": 116.4565
+    },
+    "rating": 4.2,
+    "review_count": 5600,
+    "price_level": 2,
+    "price_per_person": 120,
+    "tags": [
+      "泰国菜",
+      "约会",
+      "酸辣",
+      "出片",
+      "异国"
+    ],
+    "highlights": [
+      "冬阴功汤正宗",
+      "芒果糯米饭",
+      "环境热带风情",
+      "泰式奶茶好喝"
+    ],
+    "avg_duration_minutes": 70,
+    "thumbnail_url": "https://picsum.photos/seed/thaichili/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-021",
+    "phone": "010-64161112",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:30-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "泰辣椒位于三里屯太古里北，是一个充满活力的餐厅。冬阴功汤正宗，芒果糯米饭，环境热带风情。人均¥120左右，中等价位。家庭聚餐首选。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:30-22:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。芒果糯米饭。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。冬阴功汤正宗。人均¥120，性价比不错。",
+      "泰式奶茶好喝确实不错，值得专门来一趟。人均¥120，菜量也还可以。"
+    ],
+    "menu_highlights": "老客推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥120)。冬阴功汤正宗。"
+  },
+  {
+    "id": "rest-022",
+    "name": "寿司之神明",
+    "category": "restaurant",
+    "subcategory": "高端日料",
+    "address": "北京市朝阳区亮马桥路48号四季酒店3层",
+    "location": {
+      "lat": 39.952,
+      "lng": 116.4715
+    },
+    "rating": 4.8,
+    "review_count": 2600,
+    "price_level": 3,
+    "price_per_person": 880,
+    "tags": [
+      "日料",
+      "omakase",
+      "约会",
+      "纪念日",
+      "仪式感",
+      "高端"
+    ],
+    "highlights": [
+      "板前寿司12贯",
+      "北海道空运食材",
+      "主厨曾服务日本大使馆",
+      "需提前一周预约"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/sushi/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-022",
+    "phone": "010-64626688",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "17:30-22:00(周日休)",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "板前寿司12贯，北海道空运食材，主厨曾服务日本大使馆——这就是寿司之神明的魅力所在。作为朝阳区雅致的餐厅，这里人均¥880左右，高端消费。回头客特别多，评分4.8分。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间17:30-22:00(周日休)。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。主厨曾服务日本大使馆。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。北海道空运食材。人均¥880，性价比不错。",
+      "板前寿司12贯确实不错，值得专门来一趟。人均¥880，菜量也还可以。"
+    ],
+    "menu_highlights": "回头客最爱：三文鱼刺身、鳗鱼饭、天妇罗（人均约¥880)。板前寿司12贯。"
+  },
+  {
+    "id": "ent-012",
+    "name": "百老汇电影中心",
+    "category": "entertainment",
+    "subcategory": "电影院",
+    "address": "北京市朝阳区香江北路甲2号",
+    "location": {
+      "lat": 39.972,
+      "lng": 116.505
+    },
+    "rating": 4.5,
+    "review_count": 9200,
+    "price_level": 2,
+    "price_per_person": 65,
+    "tags": [
+      "电影",
+      "约会",
+      "室内",
+      "文艺",
+      "IMAX"
+    ],
+    "highlights": [
+      "艺术片排片多",
+      "IMAX激光厅",
+      "影厅座椅舒适",
+      "会员日半价"
+    ],
+    "avg_duration_minutes": 150,
+    "thumbnail_url": "https://picsum.photos/seed/cinema/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-012",
+    "phone": "010-84315566",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:30-23:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "艺术片排片多，IMAX激光厅，影厅座椅舒适——这就是百老汇电影中心的魅力所在。作为朝阳区惬意的休闲娱乐，这里人均¥65左右，中等价位。周末场场爆满，评分4.5分。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间09:30-23:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！影厅座椅舒适。工作人员很专业，下次还来。",
+      "IMAX激光厅。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。艺术片排片多。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "ent-013",
+    "name": "单向空间",
+    "category": "entertainment",
+    "subcategory": "书店",
+    "address": "北京市朝阳区朝阳大悦城5层",
+    "location": {
+      "lat": 39.9248,
+      "lng": 116.5145
+    },
+    "rating": 4.6,
+    "review_count": 7500,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "书店",
+      "文艺",
+      "约会",
+      "安静",
+      "咖啡",
+      "室内"
+    ],
+    "highlights": [
+      "选书品味好",
+      "有咖啡阅读区",
+      "周末有讲座沙龙",
+      "文创产品精致"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/bookstore/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-013",
+    "phone": "010-85725577",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "单向空间是北京朝阳区一家舒适的休闲娱乐，选书品味好，有咖啡阅读区，周末有讲座沙龙。免费开放，年轻人聚集地。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "文创产品精致。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。周末有讲座沙龙。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。有咖啡阅读区。免费的。"
+    ]
+  },
+  {
+    "id": "ent-014",
+    "name": "隐逸SPA",
+    "category": "entertainment",
+    "subcategory": "SPA",
+    "address": "北京市朝阳区三里屯SOHO 2号商场B1",
+    "location": {
+      "lat": 39.9325,
+      "lng": 116.4575
+    },
+    "rating": 4.7,
+    "review_count": 4200,
+    "price_level": 3,
+    "price_per_person": 320,
+    "tags": [
+      "SPA",
+      "放松",
+      "约会",
+      "按摩",
+      "养生"
+    ],
+    "highlights": [
+      "泰式精油按摩",
+      "环境禅意安静",
+      "双人房可约闺蜜/情侣",
+      "需提前3小时预约"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/spa/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-014",
+    "phone": "010-57891122",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-23:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "想找一个设计感很强的的休闲娱乐？隐逸SPA是很多人的首选。泰式精油按摩，环境禅意安静，双人房可约闺蜜/情侣。人均¥320左右，高端消费，情侣约会好去处，整体评分4.7。 有停车场，开车来很方便。 营业时间11:00-23:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！双人房可约闺蜜/情侣。工作人员很专业，下次还来。",
+      "环境禅意安静。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。泰式精油按摩。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "ent-015",
+    "name": "超级猩猩健身",
+    "category": "sports",
+    "subcategory": "健身房",
+    "address": "北京市朝阳区望京SOHO T2-B1",
+    "location": {
+      "lat": 39.9995,
+      "lng": 116.4815
+    },
+    "rating": 4.4,
+    "review_count": 6800,
+    "price_level": 2,
+    "price_per_person": 89,
+    "tags": [
+      "健身",
+      "运动",
+      "团课",
+      "室内",
+      "单车"
+    ],
+    "highlights": [
+      "按次付费不办卡",
+      "团课种类多",
+      "动感单车爆满",
+      "新手友好"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/gym/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-015",
+    "phone": null,
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "07:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "超级猩猩健身位于望京SOHO T2-B1，是一个氛围感十足的运动场馆。按次付费不办卡，团课种类多，动感单车爆满。人均¥89左右，中等价位。需要提前预约。 有停车场，开车来很方便。 营业时间07:00-22:00。",
+    "review_summary": [
+      "设施很新。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "团课种类多。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。按次付费不办卡。建议提前预约。",
+      "新手友好。运动完浑身舒畅，推荐给喜欢运动的朋友。"
+    ]
+  },
+  {
+    "id": "ent-016",
+    "name": "PageOne书店",
+    "category": "entertainment",
+    "subcategory": "书店",
+    "address": "北京市朝阳区建国路87号SKP B1",
+    "location": {
+      "lat": 39.9103,
+      "lng": 116.4778
+    },
+    "rating": 4.5,
+    "review_count": 5600,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "书店",
+      "设计",
+      "出片",
+      "安静",
+      "英文书",
+      "室内"
+    ],
+    "highlights": [
+      "设计类外文原版书全",
+      "24小时营业区",
+      "落地窗阅读区出片",
+      "有咖啡简餐"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/pageone/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-016",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-22:00(部分区域24h)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "设计类外文原版书全，24小时营业区，落地窗阅读区出片——这就是PageOne书店的魅力所在。作为朝阳区宝藏级别的休闲娱乐，这里免费开放。周末场场爆满，评分4.5分。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00(部分区域24h)。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！设计类外文原版书全。工作人员很专业，下次还来。",
+      "有咖啡简餐。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。落地窗阅读区出片。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "ent-017",
+    "name": "英皇电影城",
+    "category": "entertainment",
+    "subcategory": "电影院",
+    "address": "北京市朝阳区建外大街丁12号英皇集团中心B1",
+    "location": {
+      "lat": 39.9085,
+      "lng": 116.468
+    },
+    "rating": 4.6,
+    "review_count": 11500,
+    "price_level": 2,
+    "price_per_person": 70,
+    "tags": [
+      "电影",
+      "约会",
+      "IMAX",
+      "室内",
+      "情侣座"
+    ],
+    "highlights": [
+      "IMAX激光巨幕",
+      "情侣双人座",
+      "杜比全景声",
+      "影厅座椅可躺"
+    ],
+    "avg_duration_minutes": 150,
+    "thumbnail_url": "https://picsum.photos/seed/emperor/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-017",
+    "phone": "010-65676688",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-23:30",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "英皇电影城是北京朝阳区一家人气超高的休闲娱乐，IMAX激光巨幕，情侣双人座，杜比全景声。人均¥70左右，中等价位，年轻人聚集地。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间09:00-23:30。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "影厅座椅可躺。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。杜比全景声。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。情侣双人座。人均¥70。"
+    ]
+  },
+  {
+    "id": "sport-003",
+    "name": "温榆河骑行绿道",
+    "category": "sports",
+    "subcategory": "骑行",
+    "address": "北京市朝阳区温榆河畔",
+    "location": {
+      "lat": 40.02,
+      "lng": 116.55
+    },
+    "rating": 4.3,
+    "review_count": 1800,
+    "price_level": 1,
+    "price_per_person": 30,
+    "tags": [
+      "骑行",
+      "户外",
+      "自然",
+      "运动",
+      "亲子",
+      "宠物友好"
+    ],
+    "highlights": [
+      "沿河20公里专用骑行道",
+      "可租山地车/双人车",
+      "沿途风景好",
+      "春秋季最美"
+    ],
+    "avg_duration_minutes": 150,
+    "thumbnail_url": "https://picsum.photos/seed/bike/400/300",
+    "meituan_url": "https://meituan.com/poi/sport-003",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "全天开放",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "温榆河骑行绿道位于温榆河畔，是一个充满活力的运动场馆。沿河20公里专用骑行道，可租山地车/双人车，沿途风景好。人均¥30左右，平价亲民。运动达人聚集。 非常适合亲子家庭。可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间全天开放。",
+    "review_summary": [
+      "经常来，设施维护得很好。设施很新。建议提前预约。",
+      "可租山地车/双人车。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "沿河20公里专用骑行道。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。春秋季最美。建议提前预约。"
+    ]
+  },
+  {
+    "id": "sport-004",
+    "name": "速域卡丁车俱乐部",
+    "category": "sports",
+    "subcategory": "卡丁车",
+    "address": "北京市朝阳区金盏乡森林公园东侧",
+    "location": {
+      "lat": 39.995,
+      "lng": 116.57
+    },
+    "rating": 4.5,
+    "review_count": 3600,
+    "price_level": 2,
+    "price_per_person": 168,
+    "tags": [
+      "卡丁车",
+      "竞技",
+      "聚会",
+      "刺激",
+      "户外",
+      "运动"
+    ],
+    "highlights": [
+      "800米专业赛道",
+      "电动卡丁车零排放",
+      "计时排名系统",
+      "新手培训15分钟"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/kart/400/300",
+    "meituan_url": "https://meituan.com/poi/sport-004",
+    "phone": "010-84337788",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-21:00(周一休)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "800米专业赛道，电动卡丁车零排放，计时排名系统——这就是速域卡丁车俱乐部的魅力所在。作为朝阳区雅致的运动场馆，这里人均¥168左右，中等价位。装备党天堂，评分4.5分。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-21:00(周一休)。",
+    "review_summary": [
+      "经常来，设施维护得很好。场地条件很好。建议提前预约。",
+      "800米专业赛道。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "新手培训15分钟。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。计时排名系统。建议提前预约。"
+    ]
+  },
+  {
+    "id": "sport-005",
+    "name": "奥森皮划艇基地",
+    "category": "sports",
+    "subcategory": "皮划艇",
+    "address": "北京市朝阳区奥林匹克森林公园南园",
+    "location": {
+      "lat": 40.015,
+      "lng": 116.3895
+    },
+    "rating": 4.4,
+    "review_count": 2200,
+    "price_level": 2,
+    "price_per_person": 120,
+    "tags": [
+      "皮划艇",
+      "水上运动",
+      "户外",
+      "亲子",
+      "约会",
+      "运动"
+    ],
+    "highlights": [
+      "教练指导",
+      "双人艇适合约会",
+      "救生衣齐全安全",
+      "工作日人少"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/kayak/400/300",
+    "meituan_url": "https://meituan.com/poi/sport-005",
+    "phone": "010-84339900",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-17:00(4-10月开放)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "奥森皮划艇基地是北京朝阳区一家大气的运动场馆，教练指导，双人艇适合约会，救生衣齐全安全。人均¥120左右，中等价位，需要提前预约。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间09:00-17:00(4-10月开放)。",
+    "review_summary": [
+      "运动体验很棒。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。工作日人少。建议提前预约。",
+      "救生衣齐全安全。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "双人艇适合约会。教练很专业，新手也不用担心。"
+    ]
+  },
+  {
+    "id": "sport-006",
+    "name": "乐蹦蹦床公园",
+    "category": "sports",
+    "subcategory": "蹦床",
+    "address": "北京市朝阳区常营龙湖天街B1",
+    "location": {
+      "lat": 39.9285,
+      "lng": 116.602
+    },
+    "rating": 4.3,
+    "review_count": 4200,
+    "price_level": 2,
+    "price_per_person": 98,
+    "tags": [
+      "蹦床",
+      "亲子",
+      "运动",
+      "室内",
+      "聚会"
+    ],
+    "highlights": [
+      "超大蹦床区",
+      "海绵池",
+      "扣篮区",
+      "有儿童专区"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/trampoline/400/300",
+    "meituan_url": "https://meituan.com/poi/sport-006",
+    "phone": "010-65781100",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-21:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "想找一个精致的的运动场馆？乐蹦蹦床公园是很多人的首选。超大蹦床区，海绵池，扣篮区。人均¥98左右，中等价位，运动达人聚集，整体评分4.3。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间10:00-21:00。",
+    "review_summary": [
+      "教练很耐心。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。扣篮区。建议提前预约。",
+      "海绵池。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "超大蹦床区。教练很专业，新手也不用担心。"
+    ]
+  },
+  {
+    "id": "park-007",
+    "name": "大运河森林公园",
+    "category": "park",
+    "subcategory": "森林公园",
+    "address": "北京市通州区宋梁路",
+    "location": {
+      "lat": 39.885,
+      "lng": 116.735
+    },
+    "rating": 4.4,
+    "review_count": 5200,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "户外",
+      "免费",
+      "骑行",
+      "野餐",
+      "亲子",
+      "大片草坪",
+      "宠物友好"
+    ],
+    "highlights": [
+      "运河景观",
+      "10公里环湖步道",
+      "春季樱花林",
+      "可搭帐篷野餐"
+    ],
+    "avg_duration_minutes": 150,
+    "thumbnail_url": "https://picsum.photos/seed/grandcanal/400/300",
+    "meituan_url": "https://meituan.com/poi/park-007",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "06:00-20:00",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "大运河森林公园是北京朝阳区一家人气超高的公园，运河景观，10公里环湖步道，春季樱花林。无需门票，周末遛娃圣地。 非常适合亲子家庭。可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间06:00-20:00。",
+    "review_summary": [
+      "离家近，经常来，湖边的景色很美。免费的，良心公园。",
+      "带娃来的，孩子玩得不想走，可搭帐篷野餐。停车场很大，免费的。",
+      "春天来最美，春季樱花林。拍照效果绝了，发朋友圈被问爆。",
+      "环境维护得不错，10公里环湖步道。不过周末停车要排队。"
+    ]
+  },
+  {
+    "id": "rest-023",
+    "name": "沙县小吃",
+    "category": "restaurant",
+    "subcategory": "快餐",
+    "address": "北京市朝阳区酒仙桥路14号",
+    "location": {
+      "lat": 39.979,
+      "lng": 116.497
+    },
+    "rating": 3.8,
+    "review_count": 1500,
+    "price_level": 1,
+    "price_per_person": 18,
+    "tags": [
+      "快餐",
+      "便宜",
+      "一人食",
+      "面食",
+      "蒸饺"
+    ],
+    "highlights": [
+      "人均不到20",
+      "蒸饺+炖汤经典搭配",
+      "出餐快",
+      "打工人午饭食堂"
+    ],
+    "avg_duration_minutes": 20,
+    "thumbnail_url": "https://picsum.photos/seed/shaxian/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-023",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "06:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "沙县小吃是北京朝阳区一家大气的餐厅，人均不到20，蒸饺+炖汤经典搭配，出餐快。人均¥18左右，平价亲民，工作日中午也要排队。 非常适合亲子家庭。 营业时间06:00-22:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。打工人午饭食堂。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。出餐快。人均¥18，性价比不错。",
+      "蒸饺+炖汤经典搭配确实不错，值得专门来一趟。人均¥18，菜量也还可以。"
+    ],
+    "menu_highlights": "招牌必点：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉（人均约¥18)。人均不到20。"
+  },
+  {
+    "id": "rest-024",
+    "name": "庆丰包子铺",
+    "category": "restaurant",
+    "subcategory": "小吃",
+    "address": "北京市朝阳区工体东路甲6号",
+    "location": {
+      "lat": 39.932,
+      "lng": 116.452
+    },
+    "rating": 4,
+    "review_count": 8500,
+    "price_level": 1,
+    "price_per_person": 20,
+    "tags": [
+      "包子",
+      "北京小吃",
+      "便宜",
+      "早餐",
+      "快餐"
+    ],
+    "highlights": [
+      "猪肉大葱包子招牌",
+      "炒肝地道",
+      "人均20吃饱",
+      "老北京味道"
+    ],
+    "avg_duration_minutes": 20,
+    "thumbnail_url": "https://picsum.photos/seed/baozi/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-024",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "06:00-20:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "想找一个精致的的餐厅？庆丰包子铺是很多人的首选。猪肉大葱包子招牌，炒肝地道，人均20吃饱。人均¥20左右，平价亲民，朋友聚会常来，整体评分4。 非常适合亲子家庭。 营业时间06:00-20:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。猪肉大葱包子招牌。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。老北京味道。人均¥20，性价比不错。",
+      "人均20吃饱确实不错，值得专门来一趟。人均¥20，菜量也还可以。"
+    ],
+    "menu_highlights": "推荐：臭豆腐、炸鸡排、章鱼小丸子、烤冷面、糖葫芦（人均约¥20)。猪肉大葱包子招牌。"
+  },
+  {
+    "id": "rest-025",
+    "name": "和府捞面",
+    "category": "restaurant",
+    "subcategory": "面馆",
+    "address": "北京市朝阳区望京凯德MALL B1",
+    "location": {
+      "lat": 39.996,
+      "lng": 116.483
+    },
+    "rating": 4.2,
+    "review_count": 6200,
+    "price_level": 1,
+    "price_per_person": 38,
+    "tags": [
+      "面食",
+      "快餐",
+      "一人食",
+      "汤面",
+      "性价比"
+    ],
+    "highlights": [
+      "草本汤面招牌",
+      "书房风格环境",
+      "免费续面",
+      "出餐5分钟"
+    ],
+    "avg_duration_minutes": 25,
+    "thumbnail_url": "https://picsum.photos/seed/noodle2/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-025",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-21:30",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "和府捞面位于望京凯德MALL B1，是一个温馨的餐厅。草本汤面招牌，书房风格环境，免费续面。人均¥38左右，平价亲民。家庭聚餐首选。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间10:00-21:30。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。书房风格环境。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。草本汤面招牌。人均¥38，性价比不错。",
+      "出餐5分钟确实不错，值得专门来一趟。人均¥38，菜量也还可以。"
+    ],
+    "menu_highlights": "必试：宫保鸡丁、鱼香肉丝、糖醋里脊（人均约¥38)。草本汤面招牌。"
+  },
+  {
+    "id": "rest-026",
+    "name": "南城香",
+    "category": "restaurant",
+    "subcategory": "快餐",
+    "address": "北京市朝阳区广渠路36号",
+    "location": {
+      "lat": 39.902,
+      "lng": 116.482
+    },
+    "rating": 4.1,
+    "review_count": 4800,
+    "price_level": 1,
+    "price_per_person": 25,
+    "tags": [
+      "快餐",
+      "馄饨",
+      "便宜",
+      "24小时",
+      "夜宵"
+    ],
+    "highlights": [
+      "虾仁馄饨皮薄馅大",
+      "24小时营业",
+      "油条现炸",
+      "深夜食堂"
+    ],
+    "avg_duration_minutes": 20,
+    "thumbnail_url": "https://picsum.photos/seed/nancheng/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-026",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "24小时",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "虾仁馄饨皮薄馅大，24小时营业，油条现炸——这就是南城香的魅力所在。作为朝阳区惬意的餐厅，这里人均¥25左右，平价亲民。回头客特别多，评分4.1分。 非常适合亲子家庭。 营业时间24小时。",
+    "review_summary": [
+      "排队排了20分钟，但吃到嘴里就觉得值了。每次来都满意。服务也挺好的。",
+      "虾仁馄饨皮薄馅大。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。深夜食堂。环境还可以，适合约会。",
+      "来过好几次了，出品稳定。油条现炸。人均¥25，性价比不错。"
+    ],
+    "menu_highlights": "人气菜品：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉（人均约¥25)。虾仁馄饨皮薄馅大。"
+  },
+  {
+    "id": "rest-027",
+    "name": "张亮麻辣烫",
+    "category": "restaurant",
+    "subcategory": "麻辣烫",
+    "address": "北京市朝阳区青年路西里3号",
+    "location": {
+      "lat": 39.926,
+      "lng": 116.521
+    },
+    "rating": 4,
+    "review_count": 3500,
+    "price_level": 1,
+    "price_per_person": 28,
+    "tags": [
+      "麻辣烫",
+      "快餐",
+      "便宜",
+      "一人食",
+      "自选"
+    ],
+    "highlights": [
+      "自选食材称重",
+      "骨汤汤底",
+      "麻酱蒜泥自助",
+      "人均不到30吃饱"
+    ],
+    "avg_duration_minutes": 25,
+    "thumbnail_url": "https://picsum.photos/seed/mala/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-027",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "张亮麻辣烫是北京朝阳区一家舒适的餐厅，自选食材称重，骨汤汤底，麻酱蒜泥自助。人均¥28左右，平价亲民，工作日中午也要排队。 非常适合亲子家庭。 营业时间10:00-22:00。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。人均不到30吃饱。人均¥28，性价比不错。",
+      "麻酱蒜泥自助确实不错，值得专门来一趟。人均¥28，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。骨汤汤底。服务也挺好的。"
+    ],
+    "menu_highlights": "老客推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥28)。自选食材称重。"
+  },
+  {
+    "id": "rest-028",
+    "name": "新荣记",
+    "category": "restaurant",
+    "subcategory": "台州菜",
+    "address": "北京市朝阳区建国路甲83号华贸中心",
+    "location": {
+      "lat": 39.913,
+      "lng": 116.485
+    },
+    "rating": 4.8,
+    "review_count": 4200,
+    "price_level": 3,
+    "price_per_person": 680,
+    "tags": [
+      "米其林",
+      "商务宴请",
+      "台州菜",
+      "纪念日",
+      "仪式感",
+      "高端"
+    ],
+    "highlights": [
+      "米其林三星",
+      "黄鱼花胶招牌",
+      "管家式服务",
+      "需提前一周预约",
+      "环境私密"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/xinrongji/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-028",
+    "phone": "010-85996688",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:30-14:00, 17:30-21:30",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个设计感很强的的餐厅？新荣记是很多人的首选。米其林三星，黄鱼花胶招牌，管家式服务。人均¥680左右，高端消费，朋友聚会常来，整体评分4.8。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:30-14:00, 17:30-21:30。",
+    "review_summary": [
+      "排队排了20分钟，但吃到嘴里就觉得值了。每次来都满意。服务也挺好的。",
+      "米其林三星。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。需提前一周预约。环境还可以，适合约会。",
+      "来过好几次了，出品稳定。黄鱼花胶招牌。人均¥680，性价比不错。"
+    ],
+    "menu_highlights": "回头客最爱：宫保鸡丁、鱼香肉丝、糖醋里脊（人均约¥680)。米其林三星。"
+  },
+  {
+    "id": "rest-029",
+    "name": "然·鮨",
+    "category": "restaurant",
+    "subcategory": "高端日料",
+    "address": "北京市朝阳区麦子店街53号",
+    "location": {
+      "lat": 39.939,
+      "lng": 116.469
+    },
+    "rating": 4.7,
+    "review_count": 1800,
+    "price_level": 3,
+    "price_per_person": 1200,
+    "tags": [
+      "omakase",
+      "日料",
+      "纪念日",
+      "仪式感",
+      "高端",
+      "约会"
+    ],
+    "highlights": [
+      "主厨发办20道",
+      "当日日本空运渔获",
+      "仅有8个板前位",
+      "需提前两周预约"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/omakase/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-029",
+    "phone": "010-64625555",
+    "booking_supported": false,
+    "booking_method": "phone",
+    "opening_hours": "18:00-22:00(周日休)",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "然·鮨位于麦子店街53号，是一个氛围感十足的餐厅。主厨发办20道，当日日本空运渔获，仅有8个板前位。人均¥1200左右，高端消费。家庭聚餐首选。 拍照超出片，适合发朋友圈。 营业时间18:00-22:00(周日休)。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。当日日本空运渔获。人均¥1200，性价比不错。",
+      "主厨发办20道确实不错，值得专门来一趟。人均¥1200，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。需提前两周预约。服务也挺好的。"
+    ],
+    "menu_highlights": "招牌必点：三文鱼刺身、鳗鱼饭、天妇罗、寿喜锅（人均约¥1200)。主厨发办20道。"
+  },
+  {
+    "id": "rest-030",
+    "name": "TRB Hutong",
+    "category": "restaurant",
+    "subcategory": "欧陆料理",
+    "address": "北京市东城区沙滩北街23号",
+    "location": {
+      "lat": 39.928,
+      "lng": 116.405
+    },
+    "rating": 4.7,
+    "review_count": 2800,
+    "price_level": 3,
+    "price_per_person": 550,
+    "tags": [
+      "法餐",
+      "约会",
+      "纪念日",
+      "仪式感",
+      "胡同",
+      "景观位"
+    ],
+    "highlights": [
+      "600年寺庙改建",
+      "法餐融合中国元素",
+      "露台位看故宫角楼",
+      "服务费已含无需另付"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/trb/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-030",
+    "phone": "010-84002232",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:30-14:00, 17:30-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "TRB Hutong是北京朝阳区一家舒适的餐厅，600年寺庙改建，法餐融合中国元素，露台位看故宫角楼。人均¥550左右，高端消费，工作日中午也要排队。 拍照超出片，适合发朋友圈。 营业时间11:30-14:00, 17:30-22:00。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。服务费已含无需另付。人均¥550，性价比不错。",
+      "露台位看故宫角楼确实不错，值得专门来一趟。人均¥550，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。法餐融合中国元素。服务也挺好的。"
+    ],
+    "menu_highlights": "老客推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥550)。600年寺庙改建。"
+  },
+  {
+    "id": "ent-018",
+    "name": "MAO Livehouse",
+    "category": "entertainment",
+    "subcategory": "Livehouse",
+    "address": "北京市东城区鼓楼东大街111号",
+    "location": {
+      "lat": 39.9405,
+      "lng": 116.404
+    },
+    "rating": 4.5,
+    "review_count": 6800,
+    "price_level": 2,
+    "price_per_person": 120,
+    "tags": [
+      "音乐",
+      "Livehouse",
+      "聚会",
+      "夜生活",
+      "乐队"
+    ],
+    "highlights": [
+      "独立乐队演出",
+      "音响效果专业",
+      "站席氛围好",
+      "可买预售票便宜"
+    ],
+    "avg_duration_minutes": 150,
+    "thumbnail_url": "https://picsum.photos/seed/mao/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-018",
+    "phone": "010-64025080",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "19:00-00:00(演出日)",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "想找一个格调满满的的休闲娱乐？MAO Livehouse是很多人的首选。独立乐队演出，音响效果专业，站席氛围好。人均¥120左右，中等价位，情侣约会好去处，整体评分4.5。 营业时间19:00-00:00(演出日)。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！站席氛围好。工作人员很专业，下次还来。",
+      "音响效果专业。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。独立乐队演出。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "ent-019",
+    "name": "潘家园旧货市场",
+    "category": "entertainment",
+    "subcategory": "市集",
+    "address": "北京市朝阳区潘家园路18号",
+    "location": {
+      "lat": 39.875,
+      "lng": 116.462
+    },
+    "rating": 4.3,
+    "review_count": 15200,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "市集",
+      "古玩",
+      "淘宝",
+      "逛街",
+      "有趣",
+      "室内外"
+    ],
+    "highlights": [
+      "周末鬼市最有名",
+      "文玩核桃",
+      "旧书摊淘绝版书",
+      "手串把件品种多"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/panjiayuan/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-019",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "08:30-18:00(周末至17:00)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "潘家园旧货市场位于潘家园路18号，是一个充满活力的休闲娱乐。周末鬼市最有名，文玩核桃，旧书摊淘绝版书。免费开放。团建热门选择。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间08:30-18:00(周末至17:00)。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "文玩核桃。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。周末鬼市最有名。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。手串把件品种多。免费的。"
+    ]
+  },
+  {
+    "id": "ent-020",
+    "name": "伍德吃托克·周末市集",
+    "category": "entertainment",
+    "subcategory": "市集",
+    "address": "北京市朝阳区798艺术区南门广场",
+    "location": {
+      "lat": 39.9825,
+      "lng": 116.4955
+    },
+    "rating": 4.2,
+    "review_count": 2800,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "市集",
+      "美食",
+      "手作",
+      "周末",
+      "亲子",
+      "出片",
+      "宠物友好"
+    ],
+    "highlights": [
+      "独立设计师摊位",
+      "手工美食市集",
+      "现场音乐",
+      "每月第一周末举办"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/market/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-020",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "周末 11:00-19:00",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "伍德吃托克·周末市集是北京朝阳区一家人气超高的休闲娱乐，独立设计师摊位，手工美食市集，现场音乐。无需门票，年轻人聚集地。 非常适合亲子家庭。可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间周末 11:00-19:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！每月第一周末举办。工作人员很专业，下次还来。",
+      "现场音乐。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。手工美食市集。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "park-008",
+    "name": "颐和园",
+    "category": "park",
+    "subcategory": "皇家园林",
+    "address": "北京市海淀区新建宫门路19号",
+    "location": {
+      "lat": 39.9999,
+      "lng": 116.2754
+    },
+    "rating": 4.8,
+    "review_count": 98000,
+    "price_level": 1,
+    "price_per_person": 30,
+    "tags": [
+      "皇家园林",
+      "世界遗产",
+      "出片",
+      "划船",
+      "户外",
+      "历史文化"
+    ],
+    "highlights": [
+      "昆明湖划船",
+      "十七孔桥金光穿洞",
+      "万寿山登高",
+      "画中游拍照绝美"
+    ],
+    "avg_duration_minutes": 180,
+    "thumbnail_url": "https://picsum.photos/seed/summerpalace/400/300",
+    "meituan_url": "https://meituan.com/poi/park-008",
+    "phone": "010-62881144",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "06:30-18:00(旺季至20:00)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "昆明湖划船，十七孔桥金光穿洞，万寿山登高——这就是颐和园的魅力所在。作为朝阳区宝藏级别的公园，这里人均¥30左右，平价亲民。附近居民常去，评分4.8分。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间06:30-18:00(旺季至20:00)。",
+    "review_summary": [
+      "带娃来的，孩子玩得不想走，环境特别好。停车场很大，人均¥30。",
+      "春天来最美，昆明湖划船。拍照效果绝了，发朋友圈被问爆。",
+      "环境维护得不错，画中游拍照绝美。不过周末停车要排队。",
+      "周末来的，人不少但不算挤，万寿山登高。跑步的人很多，氛围特别好。"
+    ]
+  },
+  {
+    "id": "park-009",
+    "name": "什刹海",
+    "category": "park",
+    "subcategory": "历史文化区",
+    "address": "北京市西城区前海西街",
+    "location": {
+      "lat": 39.937,
+      "lng": 116.3875
+    },
+    "rating": 4.6,
+    "review_count": 45000,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "历史文化",
+      "划船",
+      "免费",
+      "出片",
+      "约会",
+      "酒吧街",
+      "宠物友好"
+    ],
+    "highlights": [
+      "夏天划船冬天滑冰",
+      "银锭桥看日落",
+      "后海酒吧街",
+      "胡同游三轮车"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/shichahai/400/300",
+    "meituan_url": "https://meituan.com/poi/park-009",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "全天开放",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "什刹海位于前海西街，是一个氛围感十足的公园。夏天划船冬天滑冰，银锭桥看日落，后海酒吧街。可免费进入。适合全家出动。 非常适合亲子家庭。可以带着宠物一起来。拍照超出片，适合发朋友圈。 营业时间全天开放。",
+    "review_summary": [
+      "离家近，经常来，湖边的景色很美。免费的，良心公园。",
+      "带娃来的，孩子玩得不想走，银锭桥看日落。停车场很大，免费的。",
+      "春天来最美，夏天划船冬天滑冰。拍照效果绝了，发朋友圈被问爆。",
+      "环境维护得不错，胡同游三轮车。不过周末停车要排队。"
+    ]
+  },
+  {
+    "id": "park-010",
+    "name": "故宫博物院",
+    "category": "museum",
+    "subcategory": "世界遗产",
+    "address": "北京市东城区景山前街4号",
+    "location": {
+      "lat": 39.9163,
+      "lng": 116.3972
+    },
+    "rating": 4.9,
+    "review_count": 180000,
+    "price_level": 1,
+    "price_per_person": 60,
+    "tags": [
+      "世界遗产",
+      "博物馆",
+      "历史文化",
+      "出片",
+      "必去",
+      "红墙"
+    ],
+    "highlights": [
+      "太和殿宏伟壮观",
+      "珍宝馆不容错过",
+      "红墙金瓦出片圣地",
+      "需提前预约门票限量"
+    ],
+    "avg_duration_minutes": 240,
+    "thumbnail_url": "https://picsum.photos/seed/forbiddencity/400/300",
+    "meituan_url": "https://meituan.com/poi/park-010",
+    "phone": "010-85007421",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "08:30-17:00(周一闭馆)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "故宫博物院是北京朝阳区一家人气超高的博物馆，太和殿宏伟壮观，珍宝馆不容错过，红墙金瓦出片圣地。人均¥60左右，平价亲民，适合安静逛。 非常适合亲子家庭。拍照超出片，适合发朋友圈。 营业时间08:30-17:00(周一闭馆)。",
+    "review_summary": [
+      "展览品质高。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。需提前预约门票限量。周中人少体验更好。",
+      "红墙金瓦出片圣地。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。珍宝馆不容错过。周中人少体验更好。"
+    ]
+  },
+  {
+    "id": "res-005",
+    "name": "中国国家博物馆",
+    "category": "museum",
+    "subcategory": "国家博物馆",
+    "address": "北京市东城区东长安街16号",
+    "location": {
+      "lat": 39.9054,
+      "lng": 116.4039
+    },
+    "rating": 4.8,
+    "review_count": 72000,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "博物馆",
+      "免费",
+      "历史文化",
+      "室内",
+      "亲子",
+      "教育"
+    ],
+    "highlights": [
+      "古代中国展厅必看",
+      "四羊方尊等国宝",
+      "免费需预约",
+      "可逛一整天"
+    ],
+    "avg_duration_minutes": 180,
+    "thumbnail_url": "https://picsum.photos/seed/nationalmuseum/400/300",
+    "meituan_url": "https://meituan.com/poi/res-005",
+    "phone": "010-65116400",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-17:00(周一闭馆)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "中国国家博物馆是北京朝阳区一家人气超高的博物馆，古代中国展厅必看，四羊方尊等国宝，免费需预约。无需门票，适合安静逛。 非常适合亲子家庭。拍照超出片，适合发朋友圈。 营业时间09:00-17:00(周一闭馆)。",
+    "review_summary": [
+      "展览品质高。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。可逛一整天。周中人少体验更好。",
+      "免费需预约。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。四羊方尊等国宝。周中人少体验更好。"
+    ]
+  },
+  {
+    "id": "res-006",
+    "name": "清华大学艺术博物馆",
+    "category": "museum",
+    "subcategory": "大学博物馆",
+    "address": "北京市海淀区清华园1号清华大学校内",
+    "location": {
+      "lat": 40.0035,
+      "lng": 116.326
+    },
+    "rating": 4.6,
+    "review_count": 4800,
+    "price_level": 1,
+    "price_per_person": 20,
+    "tags": [
+      "博物馆",
+      "艺术",
+      "文艺",
+      "约会",
+      "校园"
+    ],
+    "highlights": [
+      "建筑设计获奖",
+      "常设展+特展",
+      "校园内可逛清华园",
+      "票价亲民"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/tsinghua/400/300",
+    "meituan_url": "https://meituan.com/poi/res-006",
+    "phone": "010-62781012",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-17:00(周一闭馆)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "建筑设计获奖，常设展+特展，校园内可逛清华园——这就是清华大学艺术博物馆的魅力所在。作为朝阳区宝藏级别的博物馆，这里人均¥20左右，平价亲民。文艺青年必去，评分4.6分。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间09:00-17:00(周一闭馆)。",
+    "review_summary": [
+      "很安静，适合慢慢逛。展品很丰富。周中人少体验更好。",
+      "建筑设计获奖。展览质量很高，逛了2个小时还意犹未尽。",
+      "很安静，适合慢慢逛。票价亲民。周中人少体验更好。",
+      "校园内可逛清华园。展览质量很高，逛了2个小时还意犹未尽。"
+    ]
+  },
+  {
+    "id": "shop-006",
+    "name": "南锣鼓巷",
+    "category": "shopping",
+    "subcategory": "胡同商业街",
+    "address": "北京市东城区南锣鼓巷",
+    "location": {
+      "lat": 39.9385,
+      "lng": 116.4065
+    },
+    "rating": 4.4,
+    "review_count": 56000,
+    "price_level": 1,
+    "price_per_person": null,
+    "tags": [
+      "逛街",
+      "胡同",
+      "小吃",
+      "文艺",
+      "约会",
+      "出片"
+    ],
+    "highlights": [
+      "老北京胡同文化",
+      "文创小店密集",
+      "小吃一条街",
+      "周边什刹海鼓楼可串游"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/nanluo/400/300",
+    "meituan_url": "https://meituan.com/poi/shop-006",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "全天(店铺10:00-22:00)",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "老北京胡同文化，文创小店密集，小吃一条街——这就是南锣鼓巷的魅力所在。作为朝阳区雅致的购物，这里无需门票。淘货好地方，评分4.4分。 非常适合亲子家庭。拍照超出片，适合发朋友圈。 营业时间全天(店铺10:00-22:00)。",
+    "review_summary": [
+      "周末人还挺多的，选品很用心。价格免费的，可以接受。",
+      "小吃一条街。停车方便，逛完还可以在附近吃饭。",
+      "逛了一下午，文创小店密集。店面设计感很强，拍照好看。",
+      "周末人还挺多的，老北京胡同文化。价格免费的，可以接受。"
+    ]
+  },
+  {
+    "id": "rest-031",
+    "name": "四季民福故宫店",
+    "category": "restaurant",
+    "subcategory": "烤鸭",
+    "address": "北京市东城区南池子大街32号",
+    "location": {
+      "lat": 39.917,
+      "lng": 116.402
+    },
+    "rating": 4.6,
+    "review_count": 28000,
+    "price_level": 2,
+    "price_per_person": 130,
+    "tags": [
+      "烤鸭",
+      "故宫景观",
+      "排队",
+      "出片",
+      "北京菜",
+      "约会"
+    ],
+    "highlights": [
+      "二楼窗边看故宫角楼",
+      "烤鸭性价比高",
+      "炸酱面地道",
+      "景观位需提前2小时排队"
+    ],
+    "avg_duration_minutes": 80,
+    "thumbnail_url": "https://picsum.photos/seed/sijimingforbidden/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-031",
+    "phone": "010-65267388",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:30-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "想找一个设计感很强的的餐厅？四季民福故宫店是很多人的首选。二楼窗边看故宫角楼，烤鸭性价比高，炸酱面地道。人均¥130左右，中等价位，朋友聚会常来，整体评分4.6。 非常适合亲子家庭。拍照超出片，适合发朋友圈。 营业时间10:30-22:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。炸酱面地道。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。烤鸭性价比高。人均¥130，性价比不错。",
+      "二楼窗边看故宫角楼确实不错，值得专门来一趟。人均¥130，菜量也还可以。"
+    ],
+    "menu_highlights": "回头客最爱：宫保鸡丁、鱼香肉丝、糖醋里脊（人均约¥130)。二楼窗边看故宫角楼。"
+  },
+  {
+    "id": "rest-032",
+    "name": "茶汤李",
+    "category": "restaurant",
+    "subcategory": "北京小吃",
+    "address": "北京市西城区地安门外大街104号",
+    "location": {
+      "lat": 39.938,
+      "lng": 116.393
+    },
+    "rating": 4.3,
+    "review_count": 3800,
+    "price_level": 1,
+    "price_per_person": 35,
+    "tags": [
+      "北京小吃",
+      "传统",
+      "便宜",
+      "老字号",
+      "下午茶"
+    ],
+    "highlights": [
+      "杏仁茶招牌",
+      "茶汤现场冲调",
+      "豌豆黄驴打滚",
+      "逛什刹海歇脚好去处"
+    ],
+    "avg_duration_minutes": 30,
+    "thumbnail_url": "https://picsum.photos/seed/chatang/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-032",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "09:00-21:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "茶汤李位于地安门外大街104号，是一个氛围感十足的餐厅。杏仁茶招牌，茶汤现场冲调，豌豆黄驴打滚。人均¥35左右，平价亲民。家庭聚餐首选。 非常适合亲子家庭。拍照超出片，适合发朋友圈。 营业时间09:00-21:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。茶汤现场冲调。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。杏仁茶招牌。人均¥35，性价比不错。",
+      "逛什刹海歇脚好去处确实不错，值得专门来一趟。人均¥35，菜量也还可以。"
+    ],
+    "menu_highlights": "招牌必点：臭豆腐、炸鸡排、章鱼小丸子、烤冷面（人均约¥35)。杏仁茶招牌。"
+  },
+  {
+    "id": "cafe-001",
+    "name": "胡同里的猫·独立咖啡馆",
+    "category": "cafe",
+    "subcategory": "精品咖啡",
+    "address": "北京市东城区南锣鼓巷帽儿胡同12号",
+    "location": {
+      "lat": 39.9358,
+      "lng": 116.4035
+    },
+    "rating": 4.6,
+    "review_count": 3420,
+    "price_level": 2,
+    "price_per_person": 45,
+    "tags": [
+      "咖啡",
+      "安静",
+      "文艺",
+      "治愈",
+      "宠物友好",
+      "胡同"
+    ],
+    "highlights": [
+      "手冲咖啡12款单品豆",
+      "店里3只猫可撸",
+      "胡同深处超安静",
+      "有独立小院"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/hutong-cat/400/300",
+    "meituan_url": "https://meituan.com/poi/cafe-001",
+    "phone": "010-64012345",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "09:00-21:00",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "想找一个精致的的咖啡馆？胡同里的猫·独立咖啡馆是很多人的首选。手冲咖啡12款单品豆，店里3只猫可撸，胡同深处超安静。人均¥45左右，中等价位，下午茶圣地，整体评分4.6。 可以带着宠物一起来。拍照超出片，适合发朋友圈。 营业时间09:00-21:00。",
+    "review_summary": [
+      "安静又好喝。咖啡品质不错，很适合坐一下午看书。",
+      "环境特别舒服，胡同深处超安静。拍照超出片，闺蜜聚会首选。",
+      "店里3只猫可撸。价格人均¥45，比星巴克值多了。",
+      "手冲咖啡12款单品豆。咖啡品质不错，很适合坐一下午看书。"
+    ],
+    "menu_highlights": "推荐：手冲单品、冰滴咖啡、澳白、提拉米苏、牛角包（人均约¥45)。手冲咖啡12款单品豆。",
+    "travel_note": "作为咖啡馆爱好者，这家确实很惊喜。下午两点到四点人最少。会再来的。"
+  },
+  {
+    "id": "cafe-002",
+    "name": "Seesaw Coffee（三里屯店）",
+    "category": "cafe",
+    "subcategory": "连锁咖啡",
+    "address": "北京市朝阳区三里屯太古里南区B1",
+    "location": {
+      "lat": 39.9335,
+      "lng": 116.4558
+    },
+    "rating": 4.3,
+    "review_count": 5680,
+    "price_level": 2,
+    "price_per_person": 38,
+    "tags": [
+      "咖啡",
+      "出片",
+      "适合办公",
+      "网红",
+      "下午茶"
+    ],
+    "highlights": [
+      "落地窗景观位",
+      "招牌冷萃",
+      "可带电脑办公",
+      "三里屯街景"
+    ],
+    "avg_duration_minutes": 45,
+    "thumbnail_url": "https://picsum.photos/seed/seesaw/400/300",
+    "meituan_url": "https://meituan.com/poi/cafe-002",
+    "phone": "010-64167890",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "08:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "Seesaw Coffee（三里屯店）位于三里屯太古里南，是一个温馨的咖啡馆。落地窗景观位，招牌冷萃，可带电脑办公。人均¥38左右，中等价位。闺蜜聊天首选。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间08:00-22:00。",
+    "review_summary": [
+      "环境特别舒服，很适合待一下午。拍照超出片，闺蜜聚会首选。",
+      "招牌冷萃。价格人均¥38，比星巴克值多了。",
+      "落地窗景观位。咖啡品质不错，很适合坐一下午看书。",
+      "环境特别舒服，三里屯街景。拍照超出片，闺蜜聚会首选。"
+    ],
+    "menu_highlights": "招牌必点：手冲单品、冰滴咖啡、澳白、提拉米苏（人均约¥38)。落地窗景观位。"
+  },
+  {
+    "id": "cafe-003",
+    "name": "铃木食堂·咖啡书房",
+    "category": "cafe",
+    "subcategory": "日式咖啡",
+    "address": "北京市东城区杨梅竹斜街10-14号",
+    "location": {
+      "lat": 39.8975,
+      "lng": 116.3938
+    },
+    "rating": 4.7,
+    "review_count": 2890,
+    "price_level": 2,
+    "price_per_person": 55,
+    "tags": [
+      "咖啡",
+      "安静",
+      "文艺",
+      "日料",
+      "书店",
+      "胡同"
+    ],
+    "highlights": [
+      "日式手冲+简餐",
+      "店内藏书3000册",
+      "杨梅竹斜街文化地标",
+      "有独立小包间"
+    ],
+    "avg_duration_minutes": 75,
+    "thumbnail_url": "https://picsum.photos/seed/suzuki-cafe/400/300",
+    "meituan_url": "https://meituan.com/poi/cafe-003",
+    "phone": "010-63135562",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-20:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "日式手冲+简餐，店内藏书3000册，杨梅竹斜街文化地标——这就是铃木食堂·咖啡书房的魅力所在。作为朝阳区惬意的咖啡馆，这里人均¥55左右，中等价位。安静看书的好地方，评分4.7分。 拍照超出片，适合发朋友圈。 营业时间10:00-20:00。",
+    "review_summary": [
+      "环境特别舒服。价格人均¥55，比星巴克值多了。",
+      "日式手冲+简餐。咖啡品质不错，很适合坐一下午看书。",
+      "环境特别舒服，有独立小包间。拍照超出片，闺蜜聚会首选。",
+      "杨梅竹斜街文化地标。价格人均¥55，比星巴克值多了。"
+    ],
+    "menu_highlights": "回头客最爱：三文鱼刺身、鳗鱼饭、天妇罗（人均约¥55)。日式手冲+简餐。"
+  },
+  {
+    "id": "dessert-001",
+    "name": "Venchi意大利冰淇淋（国贸店）",
+    "category": "dessert",
+    "subcategory": "冰淇淋",
+    "address": "北京市朝阳区国贸商城北区B1",
+    "location": {
+      "lat": 39.9087,
+      "lng": 116.4605
+    },
+    "rating": 4.8,
+    "review_count": 8910,
+    "price_level": 2,
+    "price_per_person": 58,
+    "tags": [
+      "甜品",
+      "网红",
+      "出片",
+      "下午茶",
+      "约会",
+      "仪式感"
+    ],
+    "highlights": [
+      "意大利百年品牌",
+      "20+口味可选",
+      "手工蛋筒现做",
+      "国贸商城可逛街"
+    ],
+    "avg_duration_minutes": 30,
+    "thumbnail_url": "https://picsum.photos/seed/venchi/400/300",
+    "meituan_url": "https://meituan.com/poi/dessert-001",
+    "phone": "010-65051234",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-22:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "Venchi意大利冰淇淋（国贸店）位于国贸商城北，是一个氛围感十足的甜品店。意大利百年品牌，20+口味可选，手工蛋筒现做。人均¥58左右，中等价位。经常排队。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00。",
+    "review_summary": [
+      "味道绝了。甜度刚好，不会腻。排队的人不少但值得等。",
+      "吃完火锅来的，20+口味可选。完美收尾，幸福感满满。",
+      "意大利百年品牌。甜度刚好，不会腻。排队的人不少但值得等。",
+      "吃完火锅来的，国贸商城可逛街。完美收尾，幸福感满满。"
+    ],
+    "menu_highlights": "招牌必点：榛子巧克力冰淇淋、提拉米苏冰淇淋、芒果雪芭、可丽饼（人均约¥58)。意大利百年品牌。",
+    "travel_note": "带对象来的，对象特别开心。推荐坐在二楼窗边。强烈推荐，已经列入常去清单。"
+  },
+  {
+    "id": "dessert-002",
+    "name": "味多美·蛋糕定制（朝阳大悦城）",
+    "category": "dessert",
+    "subcategory": "蛋糕烘焙",
+    "address": "北京市朝阳区朝阳北路101号朝阳大悦城B1",
+    "location": {
+      "lat": 39.9222,
+      "lng": 116.5158
+    },
+    "rating": 4.4,
+    "review_count": 12500,
+    "price_level": 2,
+    "price_per_person": 35,
+    "tags": [
+      "蛋糕",
+      "甜品",
+      "生日",
+      "纪念日",
+      "配送",
+      "亲子"
+    ],
+    "highlights": [
+      "可定制生日蛋糕",
+      "2小时快速配送",
+      "儿童最爱的草莓蛋糕",
+      "支持到店自取"
+    ],
+    "avg_duration_minutes": 20,
+    "thumbnail_url": "https://picsum.photos/seed/wdm-cake/400/300",
+    "meituan_url": "https://meituan.com/poi/dessert-002",
+    "phone": "010-85561234",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-21:30",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "想找一个设计感很强的的甜品店？味多美·蛋糕定制（朝阳大悦城）是很多人的首选。可定制生日蛋糕，2小时快速配送，儿童最爱的草莓蛋糕。人均¥35左右，中等价位，回头客超多，整体评分4.4。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间09:00-21:30。",
+    "review_summary": [
+      "吃完火锅来的，吃了还想吃。完美收尾，幸福感满满。",
+      "儿童最爱的草莓蛋糕。甜度刚好，不会腻。排队的人不少但值得等。",
+      "吃完火锅来的，2小时快速配送。完美收尾，幸福感满满。",
+      "可定制生日蛋糕。甜度刚好，不会腻。排队的人不少但值得等。"
+    ],
+    "menu_highlights": "推荐：提拉米苏、抹茶千层、杨枝甘露、焦糖布丁、草莓奶油蛋糕（人均约¥35)。可定制生日蛋糕。"
+  },
+  {
+    "id": "bar-001",
+    "name": "School酒吧",
+    "category": "bar",
+    "subcategory": "Livehouse",
+    "address": "北京市东城区五道营胡同53号",
+    "location": {
+      "lat": 39.9478,
+      "lng": 116.4089
+    },
+    "rating": 4.6,
+    "review_count": 7800,
+    "price_level": 1,
+    "price_per_person": 60,
+    "tags": [
+      "Livehouse",
+      "乐队",
+      "精酿",
+      "音乐",
+      "潮流",
+      "夜生活"
+    ],
+    "highlights": [
+      "每晚有现场乐队",
+      "本地精酿10+款",
+      "年轻人聚集地",
+      "五道营胡同氛围好"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/school-bar/400/300",
+    "meituan_url": "https://meituan.com/poi/bar-001",
+    "phone": "010-64028880",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "18:00-02:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "每晚有现场乐队，本地精酿10+款，年轻人聚集地——这就是School酒吧的魅力所在。作为朝阳区雅致的酒吧，这里人均¥60左右，平价亲民。氛围超棒，评分4.6分。 拍照超出片，适合发朋友圈。 营业时间18:00-02:00。",
+    "review_summary": [
+      "周五晚上来的，氛围超好。精酿品质高。适合朋友聚会。",
+      "年轻人聚集地。精酿种类多，服务员会耐心介绍每款的口感。",
+      "周五晚上来的，氛围超好。本地精酿10+款。适合朋友聚会。",
+      "每晚有现场乐队。精酿种类多，服务员会耐心介绍每款的口感。"
+    ],
+    "menu_highlights": "人气菜品：IPA六连杯、世涛、酸啤、芝士汉堡（人均约¥60)。每晚有现场乐队。",
+    "travel_note": "带闺蜜来的，闺蜜特别开心。精酿六连杯性价比最高。强烈推荐，已经列入常去清单。"
+  },
+  {
+    "id": "bar-002",
+    "name": "北平机器（方家胡同店）",
+    "category": "bar",
+    "subcategory": "精酿啤酒",
+    "address": "北京市东城区方家胡同46号",
+    "location": {
+      "lat": 39.9428,
+      "lng": 116.4123
+    },
+    "rating": 4.5,
+    "review_count": 4560,
+    "price_level": 2,
+    "price_per_person": 80,
+    "tags": [
+      "精酿",
+      "酒吧",
+      "胡同",
+      "热闹",
+      "聚会",
+      "性价比",
+      "宠物友好"
+    ],
+    "highlights": [
+      "自酿金奖IPA",
+      "胡同厂房改造工业风",
+      "有户外院子",
+      "周五周末爆满需排队"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/peiping-machine/400/300",
+    "meituan_url": "https://meituan.com/poi/bar-002",
+    "phone": "010-64031234",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "17:00-01:00",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "北平机器（方家胡同店）是北京朝阳区一家大气的酒吧，自酿金奖IPA，胡同厂房改造工业风，有户外院子。人均¥80左右，中等价位，精酿爱好者天堂。 可以带着宠物一起来。拍照超出片，适合发朋友圈。 营业时间17:00-01:00。",
+    "review_summary": [
+      "酒很好喝。精酿种类多，服务员会耐心介绍每款的口感。",
+      "周五晚上来的，氛围超好。周五周末爆满需排队。适合朋友聚会。",
+      "有户外院子。精酿种类多，服务员会耐心介绍每款的口感。",
+      "周五晚上来的，氛围超好。胡同厂房改造工业风。适合朋友聚会。"
+    ],
+    "menu_highlights": "必试：IPA六连杯、世涛、酸啤（人均约¥80)。自酿金奖IPA。",
+    "travel_note": "作为酒吧爱好者，这家确实很惊喜。晚上八点后氛围最好。会再来的。"
+  },
+  {
+    "id": "rest-033",
+    "name": "花厨·Tomacado（朝阳大悦城）",
+    "category": "restaurant",
+    "subcategory": "创意菜",
+    "address": "北京市朝阳区朝阳北路101号朝阳大悦城6F",
+    "location": {
+      "lat": 39.9222,
+      "lng": 116.5158
+    },
+    "rating": 4.5,
+    "review_count": 12300,
+    "price_level": 3,
+    "price_per_person": 180,
+    "tags": [
+      "约会",
+      "仪式感",
+      "出片",
+      "鲜花",
+      "创意菜",
+      "环境好"
+    ],
+    "highlights": [
+      "全店鲜花装饰天花板",
+      "每道菜都有可食用花",
+      "约会求婚圣地",
+      "需提前3天预订"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/tomacado/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-033",
+    "phone": "010-85569876",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-21:30",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "全店鲜花装饰天花板，每道菜都有可食用花，约会求婚圣地——这就是花厨·Tomacado（朝阳大悦城）的魅力所在。作为朝阳区宝藏级别的餐厅，这里人均¥180左右，高端消费。回头客特别多，评分4.5分。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:00-21:30。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。全店鲜花装饰天花板。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。需提前3天预订。人均¥180，性价比不错。",
+      "约会求婚圣地确实不错，值得专门来一趟。人均¥180，菜量也还可以。"
+    ],
+    "menu_highlights": "推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥180)。全店鲜花装饰天花板。"
+  },
+  {
+    "id": "rest-034",
+    "name": "四季民福烤鸭店（故宫店）",
+    "category": "restaurant",
+    "subcategory": "北京菜",
+    "address": "北京市东城区南池子大街32号",
+    "location": {
+      "lat": 39.9135,
+      "lng": 116.4032
+    },
+    "rating": 4.6,
+    "review_count": 28000,
+    "price_level": 2,
+    "price_per_person": 130,
+    "tags": [
+      "北京菜",
+      "烤鸭",
+      "景观位",
+      "故宫景观",
+      "必去",
+      "老字号"
+    ],
+    "highlights": [
+      "故宫角楼景观位需排队2h",
+      "烤鸭现片皮酥肉嫩",
+      "北京菜标杆",
+      "外地朋友来京首选"
+    ],
+    "avg_duration_minutes": 75,
+    "thumbnail_url": "https://picsum.photos/seed/sijiminfo/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-034",
+    "phone": "010-65267369",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:30-21:30",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "四季民福烤鸭店（故宫店）是北京朝阳区一家人气超高的餐厅，故宫角楼景观位需排队2h，烤鸭现片皮酥肉嫩，北京菜标杆。人均¥130左右，中等价位，工作日中午也要排队。 非常适合亲子家庭。拍照超出片，适合发朋友圈。 营业时间10:30-21:30。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。外地朋友来京首选。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。北京菜标杆。人均¥130，性价比不错。",
+      "烤鸭现片皮酥肉嫩确实不错，值得专门来一趟。人均¥130，菜量也还可以。"
+    ],
+    "menu_highlights": "必试：宫保鸡丁、鱼香肉丝、糖醋里脊（人均约¥130)。故宫角楼景观位需排队2h。"
+  },
+  {
+    "id": "rest-035",
+    "name": "慢走·轻食沙拉碗（望京店）",
+    "category": "restaurant",
+    "subcategory": "轻食沙拉",
+    "address": "北京市朝阳区望京街9号望京国际中心1F",
+    "location": {
+      "lat": 39.9942,
+      "lng": 116.4835
+    },
+    "rating": 4.3,
+    "review_count": 3200,
+    "price_level": 2,
+    "price_per_person": 55,
+    "tags": [
+      "轻食",
+      "沙拉",
+      "健康",
+      "减肥",
+      "一人食",
+      "性价比"
+    ],
+    "highlights": [
+      "自选沙拉碗30+食材",
+      "高蛋白低卡套餐",
+      "可定制热量",
+      "外卖配送快"
+    ],
+    "avg_duration_minutes": 40,
+    "thumbnail_url": "https://picsum.photos/seed/slow-walk/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-035",
+    "phone": "010-84721234",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-21:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "想找一个格调满满的的餐厅？慢走·轻食沙拉碗（望京店）是很多人的首选。自选沙拉碗30+食材，高蛋白低卡套餐，可定制热量。人均¥55左右，中等价位，朋友聚会常来，整体评分4.3。 有停车场，开车来很方便。 营业时间10:00-21:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。可定制热量。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。高蛋白低卡套餐。人均¥55，性价比不错。",
+      "自选沙拉碗30+食材确实不错，值得专门来一趟。人均¥55，菜量也还可以。"
+    ],
+    "menu_highlights": "人气菜品：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉（人均约¥55)。自选沙拉碗30+食材。"
+  },
+  {
+    "id": "rest-036",
+    "name": "素食星球·创意蔬食",
+    "category": "restaurant",
+    "subcategory": "素食",
+    "address": "北京市东城区五道营胡同28号",
+    "location": {
+      "lat": 39.9468,
+      "lng": 116.408
+    },
+    "rating": 4.5,
+    "review_count": 2800,
+    "price_level": 2,
+    "price_per_person": 88,
+    "tags": [
+      "素食",
+      "创意",
+      "健康",
+      "文艺",
+      "安静",
+      "胡同",
+      "宠物友好"
+    ],
+    "highlights": [
+      "素食做出肉的口感",
+      "季节限定菜单每月换",
+      "胡同小院环境好",
+      "适合拍照"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/vegan-planet/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-036",
+    "phone": "010-64029876",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-21:00",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "素食星球·创意蔬食位于五道营胡同28号，是一个充满活力的餐厅。素食做出肉的口感，季节限定菜单每月换，胡同小院环境好。人均¥88左右，中等价位。家庭聚餐首选。 可以带着宠物一起来。拍照超出片，适合发朋友圈。 营业时间11:00-21:00。",
+    "review_summary": [
+      "口味正宗。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。季节限定菜单每月换。环境挺好的，适合约会。",
+      "来过好几次了，出品稳定。素食做出肉的口感。人均¥88，性价比不错。",
+      "适合拍照确实不错，值得专门来一趟。人均¥88，菜量也还可以。"
+    ],
+    "menu_highlights": "老客推荐：宫保鸡丁、鱼香肉丝、糖醋里脊、红烧肉、干煸四季豆（人均约¥88)。素食做出肉的口感。"
+  },
+  {
+    "id": "rest-037",
+    "name": "汕头八合里海记牛肉火锅",
+    "category": "restaurant",
+    "subcategory": "潮汕火锅",
+    "address": "北京市朝阳区青年路7号达美中心3F",
+    "location": {
+      "lat": 39.9258,
+      "lng": 116.5233
+    },
+    "rating": 4.4,
+    "review_count": 15600,
+    "price_level": 2,
+    "price_per_person": 110,
+    "tags": [
+      "火锅",
+      "聚会",
+      "热闹",
+      "性价比",
+      "夜宵",
+      "排队"
+    ],
+    "highlights": [
+      "现切鲜牛肉每日空运",
+      "手打牛肉丸Q弹",
+      "4人以上可订大桌",
+      "营业到凌晨2点"
+    ],
+    "avg_duration_minutes": 80,
+    "thumbnail_url": "https://picsum.photos/seed/bahili/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-037",
+    "phone": "010-85831234",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-02:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": false,
+    "rich_description": "现切鲜牛肉每日空运，手打牛肉丸Q弹，4人以上可订大桌——这就是汕头八合里海记牛肉火锅的魅力所在。作为朝阳区雅致的餐厅，这里人均¥110左右，中等价位。回头客特别多，评分4.4分。 非常适合亲子家庭。有停车场，开车来很方便。 营业时间11:00-02:00。",
+    "review_summary": [
+      "朋友推荐的，果然没踩雷。出品很稳。环境不错，适合约会。",
+      "来过好几次了，出品稳定。4人以上可订大桌。人均¥110，性价比不错。",
+      "手打牛肉丸Q弹确实不错，值得专门来一趟。人均¥110，菜量也还可以。",
+      "排队排了20分钟，但吃到嘴里就觉得值了。现切鲜牛肉每日空运。服务也挺好的。"
+    ],
+    "menu_highlights": "回头客最爱：毛肚、鸭肠、秘制牛肉（人均约¥110)。现切鲜牛肉每日空运。"
+  },
+  {
+    "id": "rest-038",
+    "name": "LENBACH兰巴赫·德式餐吧",
+    "category": "restaurant",
+    "subcategory": "德国菜",
+    "address": "北京市朝阳区三里屯路19号太古里北区",
+    "location": {
+      "lat": 39.9368,
+      "lng": 116.4568
+    },
+    "rating": 4.3,
+    "review_count": 5600,
+    "price_level": 2,
+    "price_per_person": 130,
+    "tags": [
+      "精酿",
+      "聚会",
+      "户外座",
+      "异国",
+      "汉堡",
+      "热闹",
+      "宠物友好"
+    ],
+    "highlights": [
+      "德国鲜酿啤酒6款",
+      "招牌脆皮猪肘",
+      "户外座位看三里屯街景",
+      "适合4-8人聚会"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/lenbach/400/300",
+    "meituan_url": "https://meituan.com/poi/rest-038",
+    "phone": "010-64171234",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "11:00-23:00",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "LENBACH兰巴赫·德式餐吧是北京朝阳区一家大气的餐厅，德国鲜酿啤酒6款，招牌脆皮猪肘，户外座位看三里屯街景。人均¥130左右，中等价位，工作日中午也要排队。 可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:00-23:00。",
+    "review_summary": [
+      "排队排了20分钟，但吃到嘴里就觉得值了。每次来都满意。服务也挺好的。",
+      "适合4-8人聚会。唯一的缺点是周末人太多，建议工作日来。",
+      "朋友推荐的，果然没踩雷。户外座位看三里屯街景。环境还可以，适合约会。",
+      "来过好几次了，出品稳定。招牌脆皮猪肘。人均¥130，性价比不错。"
+    ],
+    "menu_highlights": "招牌必点：IPA六连杯、世涛、酸啤、芝士汉堡（人均约¥130)。德国鲜酿啤酒6款。"
+  },
+  {
+    "id": "ent-019",
+    "name": "麻花即兴·喜剧夜现场",
+    "category": "entertainment",
+    "subcategory": "喜剧",
+    "address": "北京市东城区美术馆后街77号",
+    "location": {
+      "lat": 39.9278,
+      "lng": 116.4135
+    },
+    "rating": 4.6,
+    "review_count": 8900,
+    "price_level": 2,
+    "price_per_person": 120,
+    "tags": [
+      "喜剧",
+      "话剧",
+      "表演",
+      "有趣",
+      "约会",
+      "潮流"
+    ],
+    "highlights": [
+      "开心麻花即兴团队",
+      "每场不同主题",
+      "互动性强可能被拉上台",
+      "77文创园内可逛"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/comedy-live/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-019",
+    "phone": "010-64019876",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "19:00-22:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": false,
+    "photo_worthy": false,
+    "rich_description": "麻花即兴·喜剧夜现场位于美术馆后街77号，是一个充满活力的休闲娱乐。开心麻花即兴团队，每场不同主题，互动性强可能被拉上台。人均¥120左右，中等价位。团建热门选择。 营业时间19:00-22:00。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "每场不同主题。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。开心麻花即兴团队。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。77文创园内可逛。人均¥120。"
+    ]
+  },
+  {
+    "id": "ent-020",
+    "name": "798艺术区·当代艺术联展",
+    "category": "entertainment",
+    "subcategory": "展览",
+    "address": "北京市朝阳区酒仙桥路4号798艺术区",
+    "location": {
+      "lat": 39.9839,
+      "lng": 116.495
+    },
+    "rating": 4.4,
+    "review_count": 23000,
+    "price_level": 2,
+    "price_per_person": 80,
+    "tags": [
+      "展览",
+      "当代艺术",
+      "出片",
+      "文艺",
+      "打卡",
+      "设计"
+    ],
+    "highlights": [
+      "常设展+特展轮换",
+      "工业厂房改建空间大",
+      "拍照超有氛围感",
+      "园区内有多家咖啡馆"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/798-expo/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-020",
+    "phone": "010-59789876",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-18:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "798艺术区·当代艺术联展是北京朝阳区一家人气超高的休闲娱乐，常设展+特展轮换，工业厂房改建空间大，拍照超有氛围感。人均¥80左右，中等价位，年轻人聚集地。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-18:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！园区内有多家咖啡馆。工作人员很专业，下次还来。",
+      "拍照超有氛围感。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。工业厂房改建空间大。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "ent-021",
+    "name": "五道营胡同·CityWalk",
+    "category": "entertainment",
+    "subcategory": "逛街",
+    "address": "北京市东城区五道营胡同",
+    "location": {
+      "lat": 39.947,
+      "lng": 116.4085
+    },
+    "rating": 4.5,
+    "review_count": 15000,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "逛街",
+      "胡同",
+      "出片",
+      "文艺",
+      "打卡",
+      "小店",
+      "免费",
+      "宠物友好"
+    ],
+    "highlights": [
+      "独立设计师小店云集",
+      "古着/手作/杂货",
+      "比南锣鼓巷安静很多",
+      "适合慢慢逛拍一小时"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/wudaoying/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-021",
+    "phone": null,
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "全天（各店不同）",
+    "children_friendly": true,
+    "pet_friendly": true,
+    "parking_available": false,
+    "photo_worthy": true,
+    "rich_description": "想找一个格调满满的的休闲娱乐？五道营胡同·CityWalk是很多人的首选。独立设计师小店云集，古着/手作/杂货，比南锣鼓巷安静很多。可免费进入，情侣约会好去处，整体评分4.5。 非常适合亲子家庭。可以带着宠物一起来。拍照超出片，适合发朋友圈。 营业时间全天（各店不同）。",
+    "review_summary": [
+      "第一次体验，比想象中有趣！玩得很尽兴。工作人员很专业，下次还来。",
+      "比南锣鼓巷安静很多。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。古着/手作/杂货。拍照好看，女朋友很满意。",
+      "朋友聚会来的，大家都玩得很开心。独立设计师小店云集。免费的。"
+    ]
+  },
+  {
+    "id": "ent-022",
+    "name": "萌宠乐园·柴犬咖啡",
+    "category": "entertainment",
+    "subcategory": "宠物互动",
+    "address": "北京市朝阳区望京SOHO塔1B1",
+    "location": {
+      "lat": 39.9938,
+      "lng": 116.4812
+    },
+    "rating": 4.5,
+    "review_count": 6700,
+    "price_level": 2,
+    "price_per_person": 68,
+    "tags": [
+      "宠物",
+      "咖啡",
+      "治愈",
+      "出片",
+      "亲子",
+      "有趣"
+    ],
+    "highlights": [
+      "10只柴犬随便撸",
+      "可喂食拍照",
+      "有饮品+甜品套餐",
+      "周末需提前预约"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/shiba-cafe/400/300",
+    "meituan_url": "https://meituan.com/poi/ent-022",
+    "phone": "010-84725678",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-20:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "萌宠乐园·柴犬咖啡位于望京SOHO塔1B1，是一个充满活力的休闲娱乐。10只柴犬随便撸，可喂食拍照，有饮品+甜品套餐。人均¥68左右，中等价位。团建热门选择。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-20:00。",
+    "review_summary": [
+      "团建选的这里，效果超预期。超有趣的体验。适合4-6个人一起来。",
+      "第一次体验，比想象中有趣！可喂食拍照。工作人员很专业，下次还来。",
+      "10只柴犬随便撸。体验感很好，环境干净，设备也新。",
+      "约会来的，氛围很棒。周末需提前预约。拍照好看，女朋友很满意。"
+    ]
+  },
+  {
+    "id": "sports-009",
+    "name": "水立方·游泳馆",
+    "category": "sports",
+    "subcategory": "游泳",
+    "address": "北京市朝阳区天辰东路11号",
+    "location": {
+      "lat": 39.9926,
+      "lng": 116.3895
+    },
+    "rating": 4.3,
+    "review_count": 8900,
+    "price_level": 2,
+    "price_per_person": 60,
+    "tags": [
+      "运动",
+      "游泳",
+      "奥运场馆",
+      "亲子",
+      "室内",
+      "健身"
+    ],
+    "highlights": [
+      "奥运标准泳池",
+      "有儿童浅水池",
+      "水质极好",
+      "地铁8号线直达"
+    ],
+    "avg_duration_minutes": 90,
+    "thumbnail_url": "https://picsum.photos/seed/water-cube/400/300",
+    "meituan_url": "https://meituan.com/poi/sports-009",
+    "phone": "010-84378899",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "09:00-21:00",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个设计感很强的的运动场馆？水立方·游泳馆是很多人的首选。奥运标准泳池，有儿童浅水池，水质极好。人均¥60左右，中等价位，装备党天堂，整体评分4.3。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间09:00-21:00。",
+    "review_summary": [
+      "场地条件很好。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "奥运标准泳池。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。地铁8号线直达。建议提前预约。",
+      "水质极好。运动完浑身舒畅，推荐给喜欢运动的朋友。"
+    ]
+  },
+  {
+    "id": "sports-010",
+    "name": "首钢极限公园·攀岩+滑板",
+    "category": "sports",
+    "subcategory": "极限运动",
+    "address": "北京市石景山区石景山路68号首钢园内",
+    "location": {
+      "lat": 39.9078,
+      "lng": 116.1532
+    },
+    "rating": 4.6,
+    "review_count": 4500,
+    "price_level": 2,
+    "price_per_person": 100,
+    "tags": [
+      "攀岩",
+      "滑板",
+      "刺激",
+      "竞技",
+      "户外",
+      "挑战",
+      "运动"
+    ],
+    "highlights": [
+      "专业攀岩墙15米高",
+      "有初学者教练",
+      "首钢工业风拍照绝",
+      "可租装备"
+    ],
+    "avg_duration_minutes": 120,
+    "thumbnail_url": "https://picsum.photos/seed/shogang-extreme/400/300",
+    "meituan_url": "https://meituan.com/poi/sports-010",
+    "phone": "010-88291234",
+    "booking_supported": true,
+    "booking_method": "online",
+    "opening_hours": "10:00-18:00",
+    "children_friendly": false,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "专业攀岩墙15米高，有初学者教练，首钢工业风拍照绝——这就是首钢极限公园·攀岩+滑板的魅力所在。作为朝阳区宝藏级别的运动场馆，这里人均¥100左右，中等价位。运动达人聚集，评分4.6分。 有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-18:00。",
+    "review_summary": [
+      "教练很耐心。运动完浑身舒畅，推荐给喜欢运动的朋友。",
+      "首钢工业风拍照绝。教练很专业，新手也不用担心。",
+      "经常来，设施维护得很好。有初学者教练。建议提前预约。",
+      "专业攀岩墙15米高。运动完浑身舒畅，推荐给喜欢运动的朋友。"
+    ]
+  },
+  {
+    "id": "shop-007",
+    "name": "PageOne书店（北京坊店）",
+    "category": "shopping",
+    "subcategory": "书店",
+    "address": "北京市西城区廊房头条13号北京坊东区",
+    "location": {
+      "lat": 39.8978,
+      "lng": 116.3956
+    },
+    "rating": 4.7,
+    "review_count": 12000,
+    "price_level": 1,
+    "price_per_person": 0,
+    "tags": [
+      "书店",
+      "安静",
+      "文艺",
+      "设计",
+      "英文书",
+      "打卡"
+    ],
+    "highlights": [
+      "3层楼高书墙超震撼",
+      "正阳门箭楼景观窗",
+      "24小时营业的部分区域",
+      "英文原版书很全"
+    ],
+    "avg_duration_minutes": 60,
+    "thumbnail_url": "https://picsum.photos/seed/pageone/400/300",
+    "meituan_url": "https://meituan.com/poi/shop-007",
+    "phone": "010-63181234",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "10:00-22:00（部分区域24h）",
+    "children_friendly": true,
+    "pet_friendly": false,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "PageOne书店（北京坊店）是北京朝阳区一家大气的购物，3层楼高书墙超震撼，正阳门箭楼景观窗，24小时营业的部分区域。可免费进入，文艺青年聚集地。 非常适合亲子家庭。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间10:00-22:00（部分区域24h）。",
+    "review_summary": [
+      "逛起来很舒服。停车方便，逛完还可以在附近吃饭。",
+      "逛了一下午，英文原版书很全。店面设计感很强，拍照好看。",
+      "周末人还挺多的，24小时营业的部分区域。价格免费的，可以接受。",
+      "正阳门箭楼景观窗。停车方便，逛完还可以在附近吃饭。"
+    ]
+  },
+  {
+    "id": "shop-008",
+    "name": "THE WAREHOUSE·设计师折扣店",
+    "category": "shopping",
+    "subcategory": "买手店",
+    "address": "北京市朝阳区酒仙桥路4号751D·PARK内",
+    "location": {
+      "lat": 39.9856,
+      "lng": 116.4972
+    },
+    "rating": 4.4,
+    "review_count": 4500,
+    "price_level": 2,
+    "price_per_person": 0,
+    "tags": [
+      "购物",
+      "设计",
+      "折扣",
+      "潮流",
+      "打卡",
+      "798",
+      "宠物友好"
+    ],
+    "highlights": [
+      "设计师品牌常年折扣",
+      "工业风仓库改造",
+      "798园区可逛一下午",
+      "男女装+配饰都有"
+    ],
+    "avg_duration_minutes": 45,
+    "thumbnail_url": "https://picsum.photos/seed/warehouse/400/300",
+    "meituan_url": "https://meituan.com/poi/shop-008",
+    "phone": "010-59785678",
+    "booking_supported": false,
+    "booking_method": "walk_in",
+    "opening_hours": "11:00-20:00",
+    "children_friendly": false,
+    "pet_friendly": true,
+    "parking_available": true,
+    "photo_worthy": true,
+    "rich_description": "想找一个精致的的购物？THE WAREHOUSE·设计师折扣店是很多人的首选。设计师品牌常年折扣，工业风仓库改造，798园区可逛一下午。免费开放，周末逛街必去，整体评分4.4。 可以带着宠物一起来。有停车场，开车来很方便。拍照超出片，适合发朋友圈。 营业时间11:00-20:00。",
+    "review_summary": [
+      "淘到了好东西。停车方便，逛完还可以在附近吃饭。",
+      "逛了一下午，设计师品牌常年折扣。店面设计感很强，拍照好看。",
+      "周末人还挺多的，男女装+配饰都有。价格免费的，可以接受。",
+      "798园区可逛一下午。停车方便，逛完还可以在附近吃饭。"
+    ]
+  }
+]

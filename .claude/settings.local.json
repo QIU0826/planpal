@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Test-Path C:\\\\Users\\\\Administrator\\\\agentgrid *)",
+      "Bash(grep -o '\"[^\"]*\"$')",
+      "Bash(sed 's/-[0-9]*$//')",
+      "Bash(sed 's/-[0-9]*\"$/\"/')",
+      "Bash(npx tsx *)",
+      "Bash(where node *)",
+      "Bash(/d/nodejs/node node_modules/.bin/tsx src/index.ts)",
+      "Bash(/d/nodejs/node node_modules/.bin/tsx.cmd src/index.ts)",
+      "Bash(export PATH=\"/d/nodejs:$PATH\")",
+      "Bash(npx vite *)",
+      "Bash(curl *)",
+      "Bash(/d/nodejs/node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\); const j=JSON.parse\\(d\\); console.log\\('step:', j.step\\); console.log\\('title:', j.plan?.title\\); console.log\\('variants:', j.plan?.alternatives?.length\\); console.log\\('phases in v1:', j.plan?.alternatives?.[0]?.phases?.length\\); console.log\\('total_cost v1:', j.plan?.alternatives?.[0]?.total_cost?.total\\);\")",
+      "Bash(/d/nodejs/node -p \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\(0,'utf8'\\)\\); JSON.stringify\\({step:d.step, personas:d.intent?.personas?.map\\(p=>p.type+'\\('+\\(p.inferred?'推断':'输入'\\)+'\\)'\\), tags:d.intent?.constraints?.preference_tags, time:d.intent?.time_window?.target_date+' '+d.intent?.time_window?.start_after+' +'+d.intent?.time_window?.duration_hours+'h'},null,2\\)\")",
+      "Bash(/d/nodejs/node -p \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\(0,'utf8'\\)\\); JSON.stringify\\(d.intent,null,2\\)\")",
+      "Bash(/d/nodejs/node -e ' *)",
+      "Bash(/d/nodejs/node -p \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\(0,'utf8'\\)\\); 'personas='+d.intent.personas.length+' tags='+JSON.stringify\\(d.intent.constraints.preference_tags\\)+' date='+d.intent.time_window.target_date\")",
+      "Bash(/d/nodejs/node -p \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\(0,'utf8'\\)\\);'step='+d.step+' intentHasKeys='+JSON.stringify\\(Object.keys\\(d.intent||{}\\)\\)+' personas='+\\(d.intent?.personas||[]\\).length+' tags='+JSON.stringify\\(d.intent?.constraints?.preference_tags||[]\\)+' date='+d.intent?.time_window?.target_date\")",
+      "Bash(netstat -ano)",
+      "Bash(kill -9 30384)",
+      "Bash(taskkill //F //PID 30384)",
+      "Bash(/d/nodejs/node -e \"process.kill\\(30384, 'SIGKILL'\\)\")",
+      "Bash(xxd)",
+      "Bash(/d/nodejs/node -p \"const d=JSON.parse\\(require\\('fs'\\).readFileSync\\(0,'utf8'\\)\\);'succeeded='+d.summary?.succeeded+' replaced='+d.summary?.replaced+' total='+d.summary?.total_cost\")",
+      "Bash(/d/nodejs/node *)",
+      "Bash(npm install *)",
+      "Bash(pip3 list *)",
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(git config *)"
+    ]
+  }
+}

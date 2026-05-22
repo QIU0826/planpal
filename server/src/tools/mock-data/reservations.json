@@ -1,0 +1,17 @@
+{
+  "default_success_rate": 0.85,
+  "always_succeed": ["park-001", "park-003", "ent-002", "ent-006", "sport-001"],
+  "always_fail": {
+    "rest-001": {
+      "error_reason": "slot_full",
+      "alternatives": [
+        { "poi_id": "rest-002", "name": "云海肴", "reason": "距离最近，评分相同4.4，有儿童套餐，步行仅6分钟", "price_per_person": 90 },
+        { "poi_id": "rest-011", "name": "四季民福烤鸭店", "reason": "评分4.5，家庭聚餐首选，可在线取号", "price_per_person": 120 },
+        { "poi_id": "rest-008", "name": "海底捞火锅", "reason": "服务好，儿童乐园托管，24小时营业", "price_per_person": 120 }
+      ]
+    }
+  },
+  "generic_fallback": [
+    { "poi_id": "rest-002", "name": "云海肴", "reason": "附近高分替代，步行可达" }
+  ]
+}

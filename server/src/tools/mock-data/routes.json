@@ -1,0 +1,12 @@
+{
+  "modes": {
+    "driving": { "speed_kmh": 40, "label": "驾车" },
+    "transit": { "speed_kmh": 25, "label": "地铁+公交" },
+    "walking": { "speed_kmh": 5, "label": "步行" },
+    "biking": { "speed_kmh": 15, "label": "骑行" }
+  },
+  "rush_hours": [
+    { "start": 7, "end": 9, "multiplier": 1.5 },
+    { "start": 17, "end": 19, "multiplier": 1.6 }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "scenarios": {
+    "sunny": {
+      "temperature": { "min": 22, "max": 28 },
+      "condition": "sunny",
+      "precipitation_probability": 5,
+      "outdoor_suitable": true,
+      "summary": "天气晴好，适宜出行",
+      "hourly_template": { "condition": "sunny", "precipitation_probability": 5 }
+    },
+    "cloudy": {
+      "temperature": { "min": 18, "max": 25 },
+      "condition": "cloudy",
+      "precipitation_probability": 20,
+      "outdoor_suitable": true,
+      "summary": "多云天气，不影响户外活动",
+      "hourly_template": { "condition": "cloudy", "precipitation_probability": 15 }
+    },
+    "rainy": {
+      "temperature": { "min": 18, "max": 24 },
+      "condition": "rainy",
+      "precipitation_probability": 70,
+      "outdoor_suitable": false,
+      "summary": "周六小雨，降水概率70%，建议安排室内活动",
+      "hourly_template": { "condition": "rainy", "precipitation_probability": 60 }
+    }
+  },
+  "default_condition": "sunny"
+}

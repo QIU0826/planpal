@@ -1,0 +1,24 @@
+{
+  "shops": {
+    "shop-003": {
+      "name": "花店·每日鲜花",
+      "items": [
+        { "name": "鲜花花束", "base_price": 128, "delivery_time_minutes": 40 },
+        { "name": "玫瑰花盒", "base_price": 198, "delivery_time_minutes": 45 },
+        { "name": "向日葵花束", "base_price": 88, "delivery_time_minutes": 35 }
+      ]
+    },
+    "shop-004": {
+      "name": "味多美·蛋糕定制",
+      "items": [
+        { "name": "6寸庆祝蛋糕", "base_price": 168, "delivery_time_minutes": 60 },
+        { "name": "8寸生日蛋糕", "base_price": 238, "delivery_time_minutes": 75 },
+        { "name": "杯子蛋糕礼盒(6只)", "base_price": 98, "delivery_time_minutes": 45 }
+      ]
+    }
+  },
+  "default_item": {
+    "base_price": 88,
+    "delivery_time_minutes": 45
+  }
+}
